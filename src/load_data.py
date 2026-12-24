@@ -13,6 +13,18 @@ import pandas as pd
 
 RAW_DIR = Path(__file__).resolve().parent.parent / "data" / "raw"
 
+
+def _fix_mojibake(s: str) -> str:
+    """Fix double-escaped unicode in some player names, e.g. the raw file
+    stores Jóhann Guðmundsson's name as the literal text 'Gu\\u00f0mundsson'
+    instead of the character 'ð'. Leaves normal strings untouched."""
+    if not isinstance(s, str) or "\\u" not in s:
+        return s
+    try:
+        return s.encode("utf-8").decode("unicode_escape").replace("\xad", "")
+    except UnicodeDecodeError:
+        return s
+
 # The seven competition files, named exactly as Wyscout stored them.
 COMPETITION_FILES = [
     "England",
@@ -48,7 +60,22 @@ def load_players() -> pd.DataFrame:
     df = pd.DataFrame(data)
     # "role" is a nested dict like {"name": "Midfielder", "code2": "MD", ...}.
     df["role_name"] = df["role"].apply(lambda r: r["name"] if r else None)
-    return df[["wyId", "shortName", "firstName", "lastName", "role_name", "birthDate"]]
+    for col in ["shortName", "firstName", "lastName"]:
+        df[col] = df[col].apply(_fix_mojibake)
+    return df[
+        [
+            "wyId",
+            "shortName",
+            "firstName",
+            "lastName",
+            "role_name",
+            "birthDate",
+            "foot",
+            "height",
+            "weight",
+            "currentTeamId",
+        ]
+    ]
 
 
 def load_matches() -> pd.DataFrame:
