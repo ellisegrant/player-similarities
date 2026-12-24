@@ -1,0 +1,17 @@
+# Virtual environment
+.venv/
+
+# Raw and processed data -- large, reproducible from the download step in
+# the README/CLAUDE.md. Keep the folders in git via .gitkeep, not the files.
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
