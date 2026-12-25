@@ -13,6 +13,8 @@ import pandas as pd
 
 from load_data import load_matches, load_players
 from build_profiles import compute_minutes_played
+from similarity_baseline import load_feature_matrix
+from sklearn.decomposition import PCA
 
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
 PROCESSED_DIR = PROJECT_ROOT / "data" / "processed"
@@ -121,6 +123,51 @@ def fig_similarity_example():
     plt.close(fig)
 
 
+def fig_pca_variance():
+    _, X_scaled = load_feature_matrix()
+    pca = PCA(svd_solver="full").fit(X_scaled)
+    cumulative = pca.explained_variance_ratio_.cumsum() * 100
+
+    fig, ax = plt.subplots(figsize=(7, 4))
+    ax.plot(range(1, len(cumulative) + 1), cumulative, marker="o", color="#2b6cb0")
+    ax.axhline(90, color="#c53030", linestyle="--", linewidth=1.5, label="90% target")
+    ax.axvline(10, color="#805ad5", linestyle=":", linewidth=1.5, label="10 components chosen")
+    ax.set_xlabel("Number of principal components")
+    ax.set_ylabel("Cumulative variance explained (%)")
+    ax.set_title("How many components does the alternative method need?")
+    ax.legend()
+    fig.tight_layout()
+    fig.savefig(FIGURES_DIR / "fig6_pca_variance.png", dpi=150)
+    plt.close(fig)
+
+
+def fig_method_comparison():
+    baseline = pd.read_csv(PROCESSED_DIR / "similarity_baseline_top10.csv")
+    pca = pd.read_csv(PROCESSED_DIR / "similarity_pca_euclidean_top10.csv")
+    names = pd.read_csv(PROCESSED_DIR / "players_midfielders.csv")[["wyId", "shortName"]]
+    name_lookup = dict(zip(names["wyId"], names["shortName"]))
+
+    query_players = ["C. Eriksen", "K. Strootman"]
+    id_lookup = {v: k for k, v in name_lookup.items()}
+
+    fig, axes = plt.subplots(1, 2, figsize=(11, 4))
+    for ax, query_name in zip(axes, query_players):
+        pid = id_lookup[query_name]
+        base_top5 = set(baseline[baseline["playerId"] == pid].sort_values("rank").head(5)["similar_playerId"])
+        pca_top5 = set(pca[pca["playerId"] == pid].sort_values("rank").head(5)["similar_playerId"])
+        overlap = len(base_top5 & pca_top5)
+
+        ax.bar(["Baseline\n(cosine)", "Alternative\n(PCA+Euclidean)"], [5, 5], color="#cbd5e0")
+        ax.bar(["Baseline\n(cosine)", "Alternative\n(PCA+Euclidean)"], [overlap, overlap], color="#2f855a")
+        ax.set_ylim(0, 5)
+        ax.set_ylabel("Players in top-5")
+        ax.set_title(f"{query_name}: {overlap}/5 shared between methods")
+    fig.suptitle("How much does the top-5 change when only the similarity method changes?")
+    fig.tight_layout()
+    fig.savefig(FIGURES_DIR / "fig7_method_comparison.png", dpi=150)
+    plt.close(fig)
+
+
 def main():
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     fig_matches_per_competition()
@@ -128,7 +175,9 @@ def main():
     fig_minutes_distribution()
     fig_feature_distributions()
     fig_similarity_example()
-    print(f"Saved 5 figures to {FIGURES_DIR}")
+    fig_pca_variance()
+    fig_method_comparison()
+    print(f"Saved 7 figures to {FIGURES_DIR}")
 
 
 if __name__ == "__main__":

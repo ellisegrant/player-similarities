@@ -2,13 +2,13 @@
 
 **Author:** Ellise Grant
 **Status:** Living draft — updated after every step of the analysis. Not yet reviewed by a domain expert.
-**Last updated:** 2026-12-25 (through Step 4 of 8 — see Section 7)
+**Last updated:** 2026-12-25 (through Step 5 of 8 — see Section 7)
 
 ---
 
 ## Abstract
 
-Recruitment tools in football routinely recommend "similar players" to scouts and analysts, but it is rarely reported how sensitive these recommendations are to modelling choices: how playing time is handled, which statistics are used, and which similarity method is applied. This project uses a public, season-long event dataset covering seven top-level competitions (Pappalardo et al., 2019) to build a baseline similarity model for midfielders and will, in later steps, stress-test it by perturbing playing-time thresholds, feature sets, and the similarity method itself, measuring how much the top-10 recommended players change under each perturbation. This document reports progress through the data-loading, cleaning, profile-construction, and baseline-model steps; the stability experiments that are the core research contribution are not yet run. Two data-quality issues were discovered and corrected during this work (described in Section 5), underscoring the value of the planned reproducibility checks.
+Recruitment tools in football routinely recommend "similar players" to scouts and analysts, but it is rarely reported how sensitive these recommendations are to modelling choices: how playing time is handled, which statistics are used, and which similarity method is applied. This project uses a public, season-long event dataset covering seven top-level competitions (Pappalardo et al., 2019) to build a baseline similarity model for midfielders and will, in later steps, stress-test it by perturbing playing-time thresholds, feature sets, and the similarity method itself, measuring how much the top-10 recommended players change under each perturbation. This document reports progress through data loading, cleaning, profile construction, and two similarity models (a cosine-similarity baseline and a PCA + Euclidean alternative); the formal, dataset-wide stability experiments that are the core research contribution are not yet run. An early, informal comparison of the two models already shows a striking result for one player (zero overlap in the top-5 "most similar" list between methods), motivating the stability work to come. Three data-quality issues were discovered and corrected during this work (described in Section 5), underscoring the value of the planned reproducibility checks.
 
 ## 1. Introduction
 
@@ -60,6 +60,14 @@ Sixteen per-90 features were built from the event taxonomy: passing volume, duel
 
 The sixteen features were standardised (zero mean, unit variance) and compared pairwise using cosine similarity. Standardising first matters because cosine similarity is still sensitive to each feature's scale: passing volume (0–100 per 90) would otherwise dominate a comparison against, say, goals per 90 (0–0.6), regardless of standing direction. For every qualifying midfielder, the 10 most similar other midfielders by this measure were retained.
 
+### 3.4 Alternative similarity model
+
+A second, deliberately different method was built so that Step 6 can measure how much the two methods agree. Instead of comparing all 16 standardised features directly, the features were first compressed with Principal Component Analysis (PCA), and similarity was then measured as plain Euclidean (straight-line) distance between players in that compressed space — smaller distance means more similar.
+
+![PCA variance explained](figures/fig6_pca_variance.png)
+
+*Figure 6. Cumulative variance explained as more principal components are added. Reaching the project's 90% variance target requires 10 of the 16 possible components — the features are not highly redundant, so compressing them loses real information, which is exactly the kind of trade-off this alternative method is meant to expose.*
+
 ## 4. Results so far
 
 As a qualitative sanity check (not a formal validation), the baseline model's output was inspected for a few recognisable players:
@@ -74,6 +82,16 @@ Two further examples from the same run, reported directly from script output (no
 - **Kevin Strootman** → V. Koziello, S. Rudy, Zurutuza, Jorginho, N. Mendy — deeper, more possession/duel-oriented profiles.
 
 These checks are illustrative, not a validation methodology; they do not establish that the baseline model is "correct," only that its output is not obviously nonsensical.
+
+### 4.1 First look at method sensitivity
+
+Running the same 602 midfielders through the alternative (PCA + Euclidean) method and comparing its top-5 against the baseline's top-5 for the same two players already gives an early, informal answer to part of the research question — before any of Step 6's formal resampling experiments:
+
+![Method comparison](figures/fig7_method_comparison.png)
+
+*Figure 7. Overlap between the baseline and alternative methods' top-5 lists, for the same two players shown earlier. For Eriksen, 3 of the top 5 names are the same under both methods. For Strootman, the overlap is exactly zero — the two methods agree on nothing in his top 5, despite using the same underlying player data.*
+
+This is a striking early result: switching only the similarity method, with identical input data, can completely change who a specific player's "most similar" players are reported to be. It should not yet be read as a general finding — it is two players, not a systematic test — but it is a concrete preview of the instability this project exists to quantify, and it directly motivates Step 6's formal, dataset-wide stability measurements.
 
 ## 5. Data-quality issues found and corrected
 
@@ -102,7 +120,7 @@ This paper will be extended after each remaining step in the project plan:
 | 2 | Clean data, filter to midfielders | Done |
 | 3 | Build per-90 player profiles | Done |
 | 4 | Baseline similarity (cosine, standardised features) | Done |
-| 5 | Alternative similarity method (Euclidean on PCA components) | Not started |
+| 5 | Alternative similarity method (Euclidean on PCA components) | Done |
 | 6 | Stability experiments (match resampling, minutes threshold, feature-group ablation) | Not started |
 | 7 | Streamlit interface: pick a player, see similar players and why | Not started |
 | 8 | Final write-up with full results, limitations, negative results | Not started |
