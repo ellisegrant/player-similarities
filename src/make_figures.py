@@ -168,6 +168,47 @@ def fig_method_comparison():
     plt.close(fig)
 
 
+def fig_stability_overview():
+    results = pd.read_csv(PROCESSED_DIR / "stability_results.csv")
+
+    # One box per experiment variant, grouped and ordered by experiment type
+    # so related variants sit next to each other.
+    order = [
+        ("6a_resample_matches", None, "Drop 20% of\nmatches (x20)"),
+        ("6b_minutes_threshold", "450min", "Threshold\n450 min"),
+        ("6b_minutes_threshold", "600min", "Threshold\n600 min"),
+        ("6b_minutes_threshold", "1200min", "Threshold\n1200 min"),
+        ("6b_minutes_threshold", "1500min", "Threshold\n1500 min"),
+        ("6c_drop_feature_group", "drop_passing", "Drop passing\nfeatures"),
+        ("6c_drop_feature_group", "drop_defensive", "Drop defensive\nfeatures"),
+        ("6c_drop_feature_group", "drop_attacking", "Drop attacking\nfeatures"),
+        ("6c_drop_feature_group", "drop_other", "Drop other\nfeatures"),
+        ("6d_method_comparison", "pca_euclidean_vs_cosine", "Switch method\n(cosine to PCA)"),
+    ]
+
+    data, labels = [], []
+    for experiment, variant, label in order:
+        if variant is None:  # 6a: pool every repeat together
+            subset = results[results["experiment"] == experiment]
+        else:
+            subset = results[(results["experiment"] == experiment) & (results["variant"] == variant)]
+        data.append(subset["jaccard"].values)
+        labels.append(label)
+
+    fig, ax = plt.subplots(figsize=(12, 5))
+    bp = ax.boxplot(data, tick_labels=labels, showfliers=False, patch_artist=True)
+    for patch in bp["boxes"]:
+        patch.set_facecolor("#90cdf4")
+    ax.axhline(1.0, color="gray", linestyle=":", linewidth=1)
+    ax.set_ylabel("Jaccard overlap with the baseline top-10\n(1.0 = identical, 0.0 = no players in common)")
+    ax.set_title("How much does each kind of perturbation change the top-10 similar-player list?")
+    ax.set_ylim(-0.05, 1.05)
+    plt.setp(ax.get_xticklabels(), fontsize=9)
+    fig.tight_layout()
+    fig.savefig(FIGURES_DIR / "fig8_stability_overview.png", dpi=150)
+    plt.close(fig)
+
+
 def main():
     FIGURES_DIR.mkdir(parents=True, exist_ok=True)
     fig_matches_per_competition()
@@ -177,7 +218,8 @@ def main():
     fig_similarity_example()
     fig_pca_variance()
     fig_method_comparison()
-    print(f"Saved 7 figures to {FIGURES_DIR}")
+    fig_stability_overview()
+    print(f"Saved 8 figures to {FIGURES_DIR}")
 
 
 if __name__ == "__main__":

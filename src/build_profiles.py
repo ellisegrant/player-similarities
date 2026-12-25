@@ -50,8 +50,13 @@ TAG_INTERCEPTION = 1401
 TAG_DUEL_WON = 703
 
 
-def compute_minutes_played(player_ids: set) -> pd.DataFrame:
-    """One row per (match, player) with minutes played, for players in player_ids."""
+def compute_minutes_played_long(player_ids: set) -> pd.DataFrame:
+    """One row per (match, player) with minutes played, for players in player_ids.
+
+    Kept separate from the summed version below so that Step 6's
+    match-resampling experiment can drop specific matchIds and re-sum,
+    without re-reading any JSON files.
+    """
     rows = []
     for comp_file in COMPETITION_FILES:
         path = RAW_DIR / "matches" / f"matches_{comp_file}.json"
@@ -59,6 +64,7 @@ def compute_minutes_played(player_ids: set) -> pd.DataFrame:
             matches = json.load(f)
 
         for match in matches:
+            match_id = match["wyId"]
             for team in match["teamsData"].values():
                 formation = team["formation"]
                 # A handful of matches store "null" (a string) here instead of an
@@ -77,7 +83,7 @@ def compute_minutes_played(player_ids: set) -> pd.DataFrame:
                     if p["redCards"] != "0":
                         end = min(end, int(p["redCards"]))
                     rows.append(
-                        {"playerId": p["playerId"], "minutes_played": max(0, end)}
+                        {"matchId": match_id, "playerId": p["playerId"], "minutes_played": max(0, end)}
                     )
 
                 # Bench players who actually came on: play from their sub-in minute.
@@ -89,10 +95,35 @@ def compute_minutes_played(player_ids: set) -> pd.DataFrame:
                     if p["redCards"] != "0":
                         end = min(end, int(p["redCards"]))
                     rows.append(
-                        {"playerId": p["playerId"], "minutes_played": max(0, end - start)}
+                        {"matchId": match_id, "playerId": p["playerId"], "minutes_played": max(0, end - start)}
                     )
 
-    return pd.DataFrame(rows).groupby("playerId")["minutes_played"].sum().reset_index()
+    return pd.DataFrame(rows)
+
+
+def minutes_cache_path() -> Path:
+    # Caches assume player_ids is always "all midfielders" (1257 players),
+    # which is the only population this project ever passes in.
+    return PROCESSED_DIR / "minutes_long_midfielders.pkl"
+
+
+def get_minutes_long_cached(player_ids: set) -> pd.DataFrame:
+    """Same as compute_minutes_played_long, but only parses the match JSON
+    once -- later calls (e.g. repeated resampling in Step 6) reuse the cache."""
+    path = minutes_cache_path()
+    if path.exists():
+        return pd.read_pickle(path)
+    minutes_long = compute_minutes_played_long(player_ids)
+    minutes_long.to_pickle(path)
+    return minutes_long
+
+
+def compute_minutes_played(player_ids: set, excluded_match_ids: set = frozenset()) -> pd.DataFrame:
+    """Total minutes played per player, optionally ignoring some matches."""
+    minutes_long = get_minutes_long_cached(player_ids)
+    if excluded_match_ids:
+        minutes_long = minutes_long[~minutes_long["matchId"].isin(excluded_match_ids)]
+    return minutes_long.groupby("playerId")["minutes_played"].sum().reset_index()
 
 
 def load_filtered_events(player_ids: set) -> pd.DataFrame:
@@ -115,13 +146,30 @@ def load_filtered_events(player_ids: set) -> pd.DataFrame:
         df["is_duel_won"] = df["tags"].apply(lambda tags: any(t["id"] == TAG_DUEL_WON for t in tags))
 
         keep_cols = [
-            "playerId", "eventName", "subEventName",
+            "matchId", "playerId", "eventName", "subEventName",
             "is_accurate", "is_key_pass", "is_goal",
             "is_sliding_tackle", "is_interception", "is_duel_won",
         ]
         frames.append(df[keep_cols])
 
     return pd.concat(frames, ignore_index=True)
+
+
+def events_cache_path() -> Path:
+    # Same population assumption as minutes_cache_path() above.
+    return PROCESSED_DIR / "events_midfielders.pkl"
+
+
+def get_events_cached(player_ids: set) -> pd.DataFrame:
+    """Same as load_filtered_events, but only parses the ~900MB of raw JSON
+    once -- Step 6's repeated resampling and feature-group experiments
+    reuse this cache instead of re-reading every event file each time."""
+    path = events_cache_path()
+    if path.exists():
+        return pd.read_pickle(path)
+    events = load_filtered_events(player_ids)
+    events.to_pickle(path)
+    return events
 
 
 def count_actions(events: pd.DataFrame, player_ids: set) -> pd.DataFrame:
@@ -190,7 +238,7 @@ def main():
     print(f"Minutes data found for {len(minutes)} of {len(player_ids)} midfielders.")
 
     print("Loading and filtering events (this reads ~900MB of JSON, one file at a time)...")
-    events = load_filtered_events(player_ids)
+    events = get_events_cached(player_ids)
     print(f"Kept {len(events)} events belonging to midfielders.")
 
     counts = count_actions(events, player_ids)
