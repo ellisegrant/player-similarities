@@ -2,7 +2,7 @@
 
 **Author:** Ellise Grant
 **Status:** Living draft — updated after every step of the analysis. Not yet reviewed by a domain expert.
-**Last updated:** 2026-12-25 (through Step 6 of 8 — see Section 8)
+**Last updated:** 2026-12-25 (through Step 7 of 8 — see Section 8)
 
 ---
 
@@ -148,6 +148,20 @@ Two issues were caught during development and are recorded here for transparency
 2. **Pass accuracy initially exceeded 100%.** Wyscout's "accurate" tag is shared across several event types (passes, duels, free kicks, shots, saves), not exclusive to passes. The first implementation summed the tag across all event types while dividing only by pass counts, producing an impossible result. This was caught by a basic sanity check (percentages must fall in [0, 100]) and corrected to restrict the tag to pass events only.
 3. (Unrelated to the analysis, but corrected for data integrity) **722 player names were double-escaped in the raw file** — e.g. "Guðmundsson" stored as the literal text `Guðmundsson` rather than the intended character. Fixed so names display correctly.
 
+## 6a. Interactive interface
+
+The project's original plan (see the project's internal instructions) called for a small Streamlit app. That plan was deliberately revisited partway through: the goal shifted to building something closer to a polished, portfolio-grade interface, so the interactive layer was rebuilt as a proper client/server web app instead:
+
+- **Backend:** a FastAPI service (`app/backend/`) that loads every artifact Steps 3-6 already produced (profiles, both similarity models, the stability results) once at startup, and serves them as a small JSON API. It also exposes one genuinely *live* computation — given an arbitrary minutes threshold, it reruns the real Step 6b logic (standardise, compute cosine similarity, rank, compare to the baseline) on the spot, rather than looking up a precomputed value.
+- **Frontend:** a Next.js (React + TypeScript) app (`app/frontend/`) with three views:
+  - **Player Explorer** — search any of the 602 qualifying midfielders, toggle between the baseline and alternative similarity methods, see the top-10 list, and click any result to see a feature-by-feature (z-score) breakdown of *why* the model considers the two players similar.
+  - **Similarity Map** — every qualifying midfielder plotted in 2D (a PCA projection built solely for this visualisation, distinct from Step 5's 10-component alternative method), clickable to jump straight into the Explorer for that player.
+  - **Stability Lab** — the Section 5 results as an interactive boxplot, plus a live slider over the minutes threshold that recomputes the model in real time and shows exactly how one chosen player's top-10 shifts as the threshold moves.
+
+To run it locally: start the backend with `uvicorn main:app --reload --port 8000` from `app/backend/` (inside the project's Python environment, which needs `fastapi` and `uvicorn` in addition to `requirements.txt`'s original packages), then `npm install && npm run dev` from `app/frontend/` and open `http://localhost:3000`.
+
+*A note on verification:* the interface was tested end-to-end through a full type-checked production build (`next build`, which caught and fixed two real bugs — a Recharts typing error, and a mismatched prop shape in the map's click handler that would have silently broken navigation), and every API endpoint was independently exercised with real requests against the live backend. The sandboxed environment this was built in could not run a visual, screenshot-based browser check, so the UI's appearance has not yet been visually confirmed by either the author or a reviewer — that is a concrete, open item for the next hands-on session, not a claim being made here.
+
 ## 7. Limitations
 
 These apply to the project as a whole:
@@ -158,6 +172,7 @@ These apply to the project as a whole:
 - The match-resampling experiment (5.1) holds the player pool fixed to isolate pure data noise; it does not capture the additional instability from players entering or leaving the eligible pool as their resampled minutes shift, which is a related but separate effect from Section 5.2's threshold experiment.
 - All data comes from a single season (2017/18 for domestic leagues); results may not generalise to other seasons, competitions, or (untested here) other position groups.
 - These findings describe *this* feature set and *these* two similarity methods; they are evidence that the specific pipeline built here is unstable, not a universal proof that no similarity method could ever be made more robust.
+- The interactive interface (Section 6a) has been functionally verified (type-checked build, live API round-trips) but not yet visually confirmed in a real browser by a person — treat its appearance, not its data, as unconfirmed until that happens.
 
 ## 8. Project status and next steps
 
@@ -171,10 +186,10 @@ This paper will be extended after each remaining step in the project plan:
 | 4 | Baseline similarity (cosine, standardised features) | Done |
 | 5 | Alternative similarity method (Euclidean on PCA components) | Done |
 | 6 | Stability experiments (match resampling, minutes threshold, feature-group ablation) | Done |
-| 7 | Streamlit interface: pick a player, see similar players and why | Not started |
+| 7 | Interactive interface: pick a player, see similar players and why (built as FastAPI + Next.js, not the originally planned Streamlit app — see Section 6a) | Done, pending visual confirmation |
 | 8 | Final write-up with full results, limitations, negative results | Not started |
 
-An interactive interface (Step 7) is next, so that the eventual reviewer can explore individual players, comparisons, and the stability results directly rather than relying solely on this document.
+Step 8 — a final, polished write-up incorporating everything above, plus a first visual pass over the interface — is next.
 
 ## References
 
