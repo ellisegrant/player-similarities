@@ -2,13 +2,13 @@
 
 **Author:** Ellise Grant
 **Status:** Living draft — updated after every step of the analysis. Not yet reviewed by a domain expert.
-**Last updated:** 2026-12-25 (through Step 7 of 8 — see Section 8)
+**Last updated:** 2026-12-26 (through Step 8 of 8 — see Section 10)
 
 ---
 
 ## Abstract
 
-Recruitment tools in football routinely recommend "similar players" to scouts and analysts, but it is rarely reported how sensitive these recommendations are to modelling choices: how playing time is handled, which statistics are used, and which similarity method is applied. This project uses a public, season-long event dataset covering seven top-level competitions (Pappalardo et al., 2019) to build a baseline similarity model for midfielders, then formally measures how much its top-10 recommendations change under four kinds of perturbation: resampling the underlying matches, moving the minimum-minutes threshold, dropping feature groups, and switching to an entirely different similarity method. The headline result is that **similar-player recommendations are substantially unstable under every perturbation tested**, measured as the Jaccard overlap between a perturbed top-10 list and the baseline's: dropping just 20% of the season's matches at random leaves only about half of a player's top-10 list unchanged on average (mean Jaccard ≈ 0.54); dropping a single feature group (e.g. defensive actions) leaves under a third unchanged (mean Jaccard ≈ 0.29); and switching similarity method entirely, with identical input data, leaves under half unchanged (mean Jaccard ≈ 0.42). Three data-quality issues were discovered and corrected during this work (Section 6), underscoring the value of exactly this kind of reproducibility check.
+Recruitment tools in football routinely recommend "similar players" to scouts and analysts, but it is rarely reported how sensitive these recommendations are to modelling choices: how playing time is handled, which statistics are used, and which similarity method is applied. This project uses a public, season-long event dataset covering seven top-level competitions (Pappalardo et al., 2019) to build a baseline similarity model for midfielders, then formally measures how much its top-10 recommendations change under four kinds of perturbation: resampling the underlying matches, moving the minimum-minutes threshold, dropping feature groups, and switching to an entirely different similarity method. The headline result is that **similar-player recommendations are substantially unstable under every perturbation tested**, measured as the Jaccard overlap between a perturbed top-10 list and the baseline's: dropping just 20% of the season's matches at random leaves only about half of a player's top-10 list unchanged on average (mean Jaccard ≈ 0.54); dropping a single feature group (e.g. defensive actions) leaves under a third unchanged (mean Jaccard ≈ 0.29); and switching similarity method entirely, with identical input data, leaves under half unchanged (mean Jaccard ≈ 0.42). Four data-quality issues were discovered and corrected during this work (Section 7), underscoring the value of exactly this kind of reproducibility check.
 
 ## 1. Introduction
 
@@ -95,7 +95,7 @@ This is a striking early result: switching only the similarity method, with iden
 
 ## 5. Stability experiments
 
-This section is the core of the research question: holding the real match data fixed, how much does a player's top-10 "most similar" list change when one modelling choice is perturbed at a time? Every perturbation below is compared back to the Step 4 baseline (cosine similarity, 16 standardised features, 900-minute cutoff, same 602 midfielders) using the **Jaccard overlap** of the two top-10 sets — the size of their intersection divided by the size of their union, which is 1.0 for identical lists and 0.0 when they share no players at all.
+This section is the core of the research question: holding the real match data fixed, how much does a player's top-10 "most similar" list change when one modelling choice is perturbed at a time? Every perturbation below is compared back to the Step 4 baseline (cosine similarity, 16 standardised features, 900-minute cutoff, same 602 midfielders) using the **Jaccard overlap** of the two top-10 sets — the size of their intersection divided by the size of their union, which is 1.0 for identical lists and 0.0 when they share no players at all. Where a 95% confidence interval is reported for a mean Jaccard value, it is computed as mean ± 1.96 × standard error: for Section 5.1 (resampling), the standard error is taken across the 20 repeat-level means; for Sections 5.2–5.4 (single, deterministic computations each), it is taken across the per-player Jaccard values within that computation (602 players, or fewer where a stricter threshold reduced the eligible pool).
 
 ![Stability overview](figures/fig8_stability_overview.png)
 
@@ -103,19 +103,19 @@ This section is the core of the research question: holding the real match data f
 
 ### 5.1 Resampling matches (Step 6a)
 
-The season's 1,941 matches were randomly resampled 20 times, each time dropping a different random 20% of matches and rebuilding all 602 baseline players' per-90 profiles from the remaining 80% — same players, same features, same method, same threshold, only less data. Mean Jaccard overlap with the full-data baseline was consistently **0.52–0.54** across all 20 repeats (std. ≈ 0.16–0.17 per repeat). In other words, simply having had a slightly different (but equally valid) sample of the same season's matches — the kind of difference that would arise naturally from, say, data collection cutting off two months early — leaves roughly half of a typical player's top-10 list unchanged. This is pure sampling noise: nothing about the method, features, or player pool changed.
+The season's 1,941 matches were randomly resampled 20 times, each time dropping a different random 20% of matches and rebuilding all 602 baseline players' per-90 profiles from the remaining 80% — same players, same features, same method, same threshold, only less data. Mean Jaccard overlap with the full-data baseline was consistently **0.52–0.54** across all 20 repeats (std. ≈ 0.16–0.17 per repeat), averaging **0.536** across repeats (95% CI 0.533–0.539, computed from the variation between the 20 repeat-level means — a tight interval, meaning the ~0.54 figure is not a fluke of which matches happened to be dropped). In other words, simply having had a slightly different (but equally valid) sample of the same season's matches — the kind of difference that would arise naturally from, say, data collection cutting off two months early — leaves roughly half of a typical player's top-10 list unchanged. This is pure sampling noise: nothing about the method, features, or player pool changed.
 
 ### 5.2 Minimum-minutes threshold (Step 6b)
 
 The 900-minute cutoff was moved to four alternative values, rebuilding the eligible player pool and similarity rankings each time (minutes and action counts themselves are unchanged — only who's eligible to be compared changes):
 
-| Threshold | Players eligible | Mean Jaccard vs. 900-min baseline |
-|---|---|---|
-| 450 min | 718 | 0.737 |
-| 600 min | 677 | 0.798 |
-| 900 min (baseline) | 602 | 1.000 (reference) |
-| 1,200 min | 507 | 0.748 |
-| 1,500 min | 427 | 0.602 |
+| Threshold | Players eligible | Mean Jaccard vs. 900-min baseline | 95% CI |
+|---|---|---|---|
+| 450 min | 718 | 0.737 | 0.723–0.750 |
+| 600 min | 677 | 0.798 | 0.786–0.810 |
+| 900 min (baseline) | 602 | 1.000 (reference) | — |
+| 1,200 min | 507 | 0.748 | 0.733–0.762 |
+| 1,500 min | 427 | 0.602 | 0.584–0.620 |
 
 Moving the threshold by a moderate amount (±300 minutes, roughly 3 matches) keeps 70–80% of the typical list intact. Moving it further (1,500 minutes, over double the baseline) drops overlap to 0.60 — and the relationship is not simply "closer threshold, closer result": 600 minutes outperforms 1,200 minutes despite being nominally further from 900 in absolute terms, which is itself informative — the effect of a threshold change depends on how many marginal players it adds or removes from the comparison pool, not just its numeric distance from the baseline.
 
@@ -123,32 +123,24 @@ Moving the threshold by a moderate amount (±300 minutes, roughly 3 matches) kee
 
 The 16 baseline features were split into four interpretable groups, and each was removed in turn (the remaining features were re-standardised and re-compared from scratch):
 
-| Group dropped | Features removed | Mean Jaccard vs. full-feature baseline |
-|---|---|---|
-| Attacking | shots_p90, goals_p90 (2) | 0.580 |
-| Other | fouls_p90, offsides_p90, others_on_ball_p90 (3) | 0.487 |
-| Passing | passes, smart passes, crosses, key passes, pass accuracy (5) | 0.356 |
-| Defensive | duels, air duels, sliding tackles, interceptions, clearances, duel win % (6) | 0.291 |
+| Group dropped | Features removed | Mean Jaccard vs. full-feature baseline | 95% CI |
+|---|---|---|---|
+| Attacking | shots_p90, goals_p90 (2) | 0.580 | 0.564–0.596 |
+| Other | fouls_p90, offsides_p90, others_on_ball_p90 (3) | 0.487 | 0.472–0.502 |
+| Passing | passes, smart passes, crosses, key passes, pass accuracy (5) | 0.356 | 0.341–0.372 |
+| Defensive | duels, air duels, sliding tackles, interceptions, clearances, duel win % (6) | 0.291 | 0.277–0.306 |
 
-This is the single most consequential perturbation tested. Removing the **defensive** feature group changes over 70% of the typical player's top-10 on average — more disruptive than losing 20% of the season's matches, and more disruptive than switching similarity method entirely (Section 5.4). Removing the small **attacking** group (shots and goals, only 2 of 16 features — unsurprising for midfielders, who rarely shoot or score relative to their other actions) changes the least, which is a sensible, non-arbitrary result: it suggests the ranking is not being driven by an idiosyncratic handful of features, but that passing and defensive-action features together carry most of the real signal in this particular feature set.
+This is the single most consequential perturbation tested. Removing the **defensive** feature group changes over 70% of the typical player's top-10 on average — more disruptive than losing 20% of the season's matches, and more disruptive than switching similarity method entirely (Section 5.4). Removing the small **attacking** group (shots and goals, only 2 of 16 features — unsurprising for midfielders, who rarely shoot or score relative to their other actions) changes the least, which is a sensible, non-arbitrary result: it suggests the ranking is not being driven by an idiosyncratic handful of features, but that passing and defensive-action features together carry most of the real signal in this particular feature set. The four groups' confidence intervals do not overlap, so this ordering (defensive < passing < other < attacking, in disruptiveness) is not an artefact of sampling noise across players — it reflects a real, consistent difference in how much each group of features contributes to the baseline ranking.
 
 ### 5.4 Switching similarity method (Step 6d)
 
-Comparing the Step 4 baseline (cosine similarity) against the Step 5 alternative (PCA + Euclidean distance) across all 602 midfielders — not just the two anecdotal examples from Section 4.1 — gives a mean Jaccard overlap of **0.421**. This confirms, formally and at full scale, what Section 4.1's two examples suggested: changing only the similarity method, with identical players and identical features, changes more than half of the typical top-10 list.
+Comparing the Step 4 baseline (cosine similarity) against the Step 5 alternative (PCA + Euclidean distance) across all 602 midfielders — not just the two anecdotal examples from Section 4.1 — gives a mean Jaccard overlap of **0.421** (95% CI 0.405–0.437). This confirms, formally and at full scale, what Section 4.1's two examples suggested: changing only the similarity method, with identical players and identical features, changes more than half of the typical top-10 list.
 
 ### 5.5 Interpretation
 
 Ranked from least to most disruptive, the perturbations tested were: a moderate minutes-threshold shift (≈0.75–0.80) < a large minutes-threshold shift or dropping a small, low-signal feature group (≈0.58–0.60) < resampling 20% of the season's matches (≈0.53) < switching similarity method (≈0.42) < dropping a major feature group, passing or defensive (≈0.29–0.36). No perturbation tested left the list fully stable, and several of them — plausible choices any analyst might make without a second thought — changed the majority of a player's recommended comparisons. This directly answers the research question posed in Section 1: "similar player" recommendations built this way are not robust to small, defensible changes in methodology, and a single top-10 list should be read as one sample from a range of plausible answers, not a ground truth.
 
-## 6. Data-quality issues found and corrected
-
-Two issues were caught during development and are recorded here for transparency, since they illustrate exactly the kind of fragility this project is designed to probe:
-
-1. **Malformed substitution records.** A handful of matches store the literal string `"null"` rather than an empty list where no substitutions occurred, which crashed the minutes-played calculation until handled explicitly.
-2. **Pass accuracy initially exceeded 100%.** Wyscout's "accurate" tag is shared across several event types (passes, duels, free kicks, shots, saves), not exclusive to passes. The first implementation summed the tag across all event types while dividing only by pass counts, producing an impossible result. This was caught by a basic sanity check (percentages must fall in [0, 100]) and corrected to restrict the tag to pass events only.
-3. (Unrelated to the analysis, but corrected for data integrity) **722 player names were double-escaped in the raw file** — e.g. "Guðmundsson" stored as the literal text `Guðmundsson` rather than the intended character. Fixed so names display correctly.
-
-## 6a. Interactive interface
+## 6. Interactive interface
 
 The project's original plan (see the project's internal instructions) called for a small Streamlit app. That plan was deliberately revisited partway through: the goal shifted to building something closer to a polished, portfolio-grade interface, so the interactive layer was rebuilt as a proper client/server web app instead:
 
@@ -162,7 +154,17 @@ To run it locally: start the backend with `uvicorn main:app --reload --port 8000
 
 *A note on verification:* the interface was tested end-to-end through a full type-checked production build (`next build`, which caught and fixed two real bugs — a Recharts typing error, and a mismatched prop shape in the map's click handler that would have silently broken navigation), and every API endpoint was independently exercised with real requests against the live backend. The sandboxed environment this was built in could not run a visual, screenshot-based browser check, so the UI's appearance has not yet been visually confirmed by either the author or a reviewer — that is a concrete, open item for the next hands-on session, not a claim being made here.
 
-## 7. Limitations
+## 7. Data-quality issues found and corrected
+
+Three issues were caught during development and are recorded here for transparency, since they illustrate exactly the kind of fragility this project is designed to probe:
+
+1. **Malformed substitution records.** A handful of matches store the literal string `"null"` rather than an empty list where no substitutions occurred, which crashed the minutes-played calculation until handled explicitly.
+2. **Pass accuracy initially exceeded 100%.** Wyscout's "accurate" tag is shared across several event types (passes, duels, free kicks, shots, saves), not exclusive to passes. The first implementation summed the tag across all event types while dividing only by pass counts, producing an impossible result. This was caught by a basic sanity check (percentages must fall in [0, 100]) and corrected to restrict the tag to pass events only.
+3. (Unrelated to the analysis, but corrected for data integrity) **722 player names were double-escaped in the raw file** — e.g. "Guðmundsson" stored as the literal text `Guðmundsson` rather than the intended character. Fixed so names display correctly.
+
+A fourth issue surfaced while building the interface (Section 6), caught the same way as the second: a type-checked build and a careful read of the Recharts API documentation revealed that the Similarity Map's click handler was reading the wrong field of the event payload, which would have silently sent every click to an undefined player rather than erroring visibly. Fixed before the first production build passed.
+
+## 8. Limitations
 
 These apply to the project as a whole:
 
@@ -172,11 +174,19 @@ These apply to the project as a whole:
 - The match-resampling experiment (5.1) holds the player pool fixed to isolate pure data noise; it does not capture the additional instability from players entering or leaving the eligible pool as their resampled minutes shift, which is a related but separate effect from Section 5.2's threshold experiment.
 - All data comes from a single season (2017/18 for domestic leagues); results may not generalise to other seasons, competitions, or (untested here) other position groups.
 - These findings describe *this* feature set and *these* two similarity methods; they are evidence that the specific pipeline built here is unstable, not a universal proof that no similarity method could ever be made more robust.
-- The interactive interface (Section 6a) has been functionally verified (type-checked build, live API round-trips) but not yet visually confirmed in a real browser by a person — treat its appearance, not its data, as unconfirmed until that happens.
+- The interactive interface (Section 6) has been functionally verified (type-checked build, live API round-trips) but not yet visually confirmed in a real browser by a person — treat its appearance, not its data, as unconfirmed until that happens.
 
-## 8. Project status and next steps
+## 9. Conclusion
 
-This paper will be extended after each remaining step in the project plan:
+This project set out to answer a narrow, concrete question: holding real match data fixed, how much do "similar player" recommendations change under small, individually defensible modelling choices? The answer, measured across four kinds of perturbation and 602 real midfielders, is that they change substantially every time — by as little as 20% (dropping a minor feature group) and by as much as 70% (dropping a major one), with resampling the same season's matches alone already changing roughly half of a typical list. None of the four perturbations tested is an unusual or adversarial choice; each is the kind of decision an analyst could easily make without a second thought, and each produces a meaningfully different shortlist of "similar" players for the same real player.
+
+The practical implication is not that similarity-based scouting tools are useless, but that a single top-10 list should never be presented, or read, as a precise or singular answer. Reporting a *range* of plausible similar players across a few reasonable modelling choices — which this project's own interface now makes possible to generate interactively — would be a more honest and more useful product than the single ranked list most tools show today. The data-quality issues caught along the way (Section 7) reinforce the same point from a different angle: even a well-studied, widely-used public dataset contains quirks that silently break a model's assumptions until specifically checked for, which is itself an argument for building reproducibility checks into any similarity tool from the start rather than treating its output as self-evidently correct.
+
+This is one feature set, two similarity methods, one position group, and one season of data. The findings describe the specific pipeline built here, not a universal law about player-similarity modelling — but the scale of the instability found, and the ordinariness of the choices that produced it, suggest the underlying concern generalises well beyond this particular project.
+
+## 10. Project status and next steps
+
+Final status against the original eight-step plan:
 
 | Step | Description | Status |
 |---|---|---|
@@ -186,10 +196,10 @@ This paper will be extended after each remaining step in the project plan:
 | 4 | Baseline similarity (cosine, standardised features) | Done |
 | 5 | Alternative similarity method (Euclidean on PCA components) | Done |
 | 6 | Stability experiments (match resampling, minutes threshold, feature-group ablation) | Done |
-| 7 | Interactive interface: pick a player, see similar players and why (built as FastAPI + Next.js, not the originally planned Streamlit app — see Section 6a) | Done, pending visual confirmation |
-| 8 | Final write-up with full results, limitations, negative results | Not started |
+| 7 | Interactive interface: pick a player, see similar players and why (built as FastAPI + Next.js, not the originally planned Streamlit app — see Section 6) | Done, pending visual confirmation |
+| 8 | Final write-up with full results, limitations, negative results | Done |
 
-Step 8 — a final, polished write-up incorporating everything above, plus a first visual pass over the interface — is next.
+All eight steps of the original plan are now complete. The one genuinely open item is a first hands-on, visual pass over the interface (Section 6) by a person — everything else in this document describes work that has been run and checked against real output. The natural next step beyond the original plan is independent review: handing this document and the running interface to someone who did not build either, and seeing whether the findings and the tool hold up to a fresh, critical look.
 
 ## References
 
