@@ -191,6 +191,10 @@ def main():
 
     print("Rebuilding full (pre-cutoff) profiles for all midfielders, for the threshold experiment...")
     all_profiles = build_profiles_for_players(all_player_ids)
+    # Persisted as a small CSV so the backend API (app/backend/) can serve the
+    # live threshold slider without needing the ~900MB of raw JSON or the
+    # large events cache -- just this one pre-cutoff table.
+    all_profiles.to_csv(PROCESSED_DIR / "player_profiles_all_midfielders.csv", index=False)
 
     print("\n=== 6a: resampling matches (20 repeats, dropping 20% of matches each time) ===")
     resample_results = experiment_resample_matches(baseline_profiles, baseline_top10)

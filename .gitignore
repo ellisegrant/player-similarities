@@ -7,6 +7,16 @@ data/raw/*
 !data/raw/.gitkeep
 data/processed/*
 !data/processed/.gitkeep
+# Small (a few MB total), final-output CSVs the deployed backend (app/backend/)
+# needs to run without the ~900MB raw dataset -- everything else in
+# data/processed/ stays regenerable-but-ignored.
+!data/processed/player_profiles_midfielders.csv
+!data/processed/player_profiles_all_midfielders.csv
+!data/processed/players_midfielders.csv
+!data/processed/teams.csv
+!data/processed/similarity_baseline_top10.csv
+!data/processed/similarity_pca_euclidean_top10.csv
+!data/processed/stability_results.csv
 
 # Python
 __pycache__/

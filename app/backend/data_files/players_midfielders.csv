@@ -1,0 +1,1258 @@
+wyId,shortName,firstName,lastName,role_name,birthDate,foot,height,weight,currentTeamId
+32793,A. N'Diaye,Alfred John Momar,N'Diaye,Midfielder,1990-03-06,right,187.0,82.0,683
+54,C. Eriksen,Christian ,Dannemann Eriksen,Midfielder,1992-02-14,right,180.0,76.0,1624
+65596,M. Sabitzer,Marcel,Sabitzer,Midfielder,1994-03-17,right,177.0,74.0,2975
+93,J. Guðmundsson,Johann ,Berg Guðmundsson,Midfielder,1990-10-27,left,186.0,77.0,1646
+114,K. Strootman,Kevin,Strootman,Midfielder,1990-02-13,left,186.0,78.0,3158
+142,K. El Ahmadi,Karim,El Ahmadi Al Aroos,Midfielder,1985-01-27,right,179.0,78.0,16469
+174,F. Đuričić,Filip,Đuričić,Midfielder,1992-01-30,right,181.0,72.0,3219
+261,N. Chadli,Nacer,Chadli,Midfielder,1989-08-02,right,187.0,80.0,1627
+295273,G. Donsah,Godfred,Donsah,Midfielder,1996-06-07,right,175.0,70.0,3166
+383,D. Tadić,Dušan,Tadić,Midfielder,1988-11-20,left,181.0,76.0,9
+405,L. Schöne,Lasse,Schöne,Midfielder,1986-05-27,right,177.0,78.0,9
+376908,A. Jallow,Ablie,Jallow,Midfielder,1998-11-14,left,166.0,56.0,3777
+360992,D. Zakaria,Denis Lemi,Zakaria Lako Lado,Midfielder,1996-11-20,right,191.0,80.0,2454
+625,M. de Roon,Marten,de Roon,Midfielder,1991-03-29,right,185.0,76.0,3172
+230020,A. Iwobi,Alex,Iwobi,Midfielder,1996-05-03,right,180.0,75.0,1609
+328333,L. Pellegrini,Lorenzo,Pellegrini,Midfielder,1996-06-19,right,186.0,77.0,3158
+295569,Otávio,Otávio Henrique,Passos Santos,Midfielder,1994-05-04,right,176.0,73.0,3772
+426714,A. Caci,Anthony,Caci,Midfielder,1997-07-01,right,184.0,70.0,3779
+131959,J. Seri,Jean Michaël,Seri,Midfielder,1991-07-19,right,168.0,65.0,3775
+263091,Gumbau,Gerard,Gumbau Garriga,Midfielder,1994-12-18,left,187.0,77.0,712
+66654,K. Onisiwo,Karim,Onisiwo,Midfielder,1992-03-17,right,188.0,76.0,2460
+329026,Carlos Calderón,Carlos,Calderón López,Midfielder,1995-04-14,right,182.0,69.0,698
+361807,R. Bentancur,Rodrigo,Bentancur Colmán,Midfielder,1997-06-25,right,185.0,73.0,3159
+263591,A. Deiola,Alessandro,Deiola,Midfielder,1995-08-01,right,190.0,85.0,3173
+263614,N. Amiri,Nadiem,Amiri,Midfielder,1996-10-27,right,180.0,73.0,2482
+230895,Pere Pons,Pere,Pons Riera,Midfielder,1993-02-20,right,177.0,70.0,756
+230897,Fede Cartabia,Federico Nicolás,Cartabia,Midfielder,1993-01-20,left,169.0,65.0,677
+38241,Ó. Skúlason,Ólafur Ingi,Skúlason,Midfielder,1983-04-01,right,183.0,81.0,7727
+165425,D. Kohr,Dominik,Kohr,Midfielder,1994-01-31,right,183.0,79.0,2446
+99902,P. Zieliński,Piotr,Zieliński,Midfielder,1994-05-20,right,180.0,75.0,3187
+263802,Y. Tielemans,Youri,Tielemans,Midfielder,1997-05-07,right,176.0,72.0,19830
+1729,R. Bazoer,Riechedly,Bazoer,Midfielder,1996-10-12,right,184.0,74.0,2451
+395114,Zubeldía,Igor,Zubeldía Elorza,Midfielder,1997-03-30,right,180.0,79.0,687
+388099,E. Bearzotti,Enrico,Bearzotti,Midfielder,1996-10-20,right,180.0,70.0,3194
+264778,M. El Id,Moctar El Hacen,El Id,Midfielder,1997-12-31,right,181.0,79.0,695
+330387,M. Coco,Marcus,Coco,Midfielder,1996-06-24,right,184.0,78.0,3785
+265172,A. Barák,Antonín,Barák,Midfielder,1994-12-03,left,190.0,86.0,3163
+134174,Samu Castillejo,Samuel ,Castillejo Azuaga,Midfielder,1995-01-18,left,182.0,67.0,682
+265366,W. Ndidi,Onyinye Wilfred,Ndidi,Midfielder,1996-12-16,right,187.0,80.0,1631
+167104,Eloi Amagat,Eloi,Amagat Arimany,Midfielder,1985-05-21,right,180.0,72.0,756
+3280,É. Banega,Éver Maximiliano David,Banega,Midfielder,1988-06-29,right,174.0,71.0,680
+3282,Canales,Sergio,Canales Madrazo,Midfielder,1991-02-16,left,180.0,74.0,687
+3286,Dani Parejo,Daniel,Parejo Muñoz,Midfielder,1989-04-16,right,182.0,74.0,674
+3287,Portu,Cristian,Portugués Manzanera,Midfielder,1992-05-21,right,178.0,75.0,756
+101592,K. Honda,Keisuke,Honda,Midfielder,1986-06-13,left,182.0,76.0,8311
+3289,M. Topal,Mehmet,Topal,Midfielder,1986-03-03,right,187.0,82.0,4487
+3315,L. Diarra,Lassana,Diarra,Midfielder,1985-03-10,right,173.0,67.0,3767
+3317,Granero,Esteban Félix,Granero Molina,Midfielder,1987-07-02,right,180.0,78.0,691
+3318,S. Khedira,Sami,Khedira,Midfielder,1987-04-04,right,189.0,85.0,3159
+3319,M. Özil,Mesut,Özil,Midfielder,1988-10-15,left,180.0,76.0,1609
+3320,N. Şahin,Nuri,Şahin,Midfielder,1988-09-05,left,180.0,73.0,2447
+3344,Rafinha,Rafael,Alcântara do Nascimento,Midfielder,1993-02-12,left,174.0,71.0,3161
+3345,Thiago Alcântara,Thiago,Alcântara do Nascimento,Midfielder,1991-04-11,right,174.0,70.0,2444
+3346,Sergio Busquets,Sergio,Busquets i Burgos,Midfielder,1988-07-16,right,189.0,76.0,676
+3349,J. dos Santos,Jonathan,dos Santos Ramírez,Midfielder,1990-04-26,right,172.0,68.0,7847
+3353,Iniesta,Andrés,Iniesta Luján,Midfielder,1984-05-11,right,171.0,68.0,12804
+134429,L. Capezzi,Leonardo,Capezzi,Midfielder,1995-03-28,right,178.0,72.0,3164
+134435,A. Grassi,Alberto,Grassi,Midfielder,1995-03-07,right,184.0,75.0,3204
+3384,A. Guardado,José Andrés,Guardado Hernández,Midfielder,1986-09-28,left,169.0,67.0,684
+101699,A. Samedov,Alexandr,Samedov,Midfielder,1984-07-19,right,177.0,75.0,13888
+3409,San José,Mikel,San José Domínguez,Midfielder,1989-05-30,right,187.0,79.0,678
+3414,Iturraspe,Ander,Iturraspe Derteano,Midfielder,1989-03-08,right,187.0,77.0,678
+3416,Javi Martínez,Javier,Martínez Aginaga,Midfielder,1988-09-02,right,190.0,81.0,2444
+3420,Susaeta,Markel,Susaeta Laskurain,Midfielder,1987-12-14,right,179.0,66.0,678
+3423,Ibai Gómez,Ibai,Gómez Pérez,Midfielder,1989-11-11,right,177.0,72.0,696
+134508,S. Fofana,Seko,Fofana,Midfielder,1995-05-07,right,183.0,77.0,3163
+3443,Koke,Jorge,Resurrección Merodio,Midfielder,1992-01-08,right,177.0,73.0,679
+3445,E. Salvio,Eduardo Antonio,Salvio,Midfielder,1990-07-13,right,173.0,77.0,9607
+3448,A. Turan,Arda,Turan,Midfielder,1987-01-30,right,175.0,76.0,4535
+3470,Campaña,José Ángel,Gómez Campaña,Midfielder,1993-05-31,right,179.0,70.0,695
+3474,Jesús Navas,Jesús,Navas González,Midfielder,1985-11-21,right,172.0,60.0,680
+3476,I. Rakitić,Ivan,Rakitić,Midfielder,1988-03-10,right,184.0,78.0,676
+3484,Luis Alberto,Luis Alberto,Romero Alconchel,Midfielder,1992-09-28,right,182.0,72.0,3162
+3503,Raúl García,Raúl,García Escudero,Midfielder,1986-07-11,right,184.0,83.0,678
+3509,M. Shojaei,Masoud,Shojaei Soleimani,Midfielder,1984-06-09,right,184.0,73.0,10788
+3510,Timor,David,Timor Copoví,Midfielder,1989-10-17,left,186.0,80.0,756
+265673,Bernardo Silva,Bernardo,Mota Veiga de Carvalho e Silva,Midfielder,1994-08-10,left,173.0,64.0,1625
+3535,J. de Guzmán,Jonathan ,de Guzmán,Midfielder,1987-09-13,right,173.0,75.0,2462
+3538,M. Wakaso,Mubarak,Wakaso,Midfielder,1990-07-25,left,171.0,72.0,696
+3539,H. Pérez,Hernán Arsenio,Pérez González,Midfielder,1989-02-25,right,180.0,71.0,696
+3541,Bruno,Bruno ,Soriano Llido,Midfielder,1984-06-12,left,184.0,73.0,682
+3542,Trigueros,Manuel,Trigueros Muñoz,Midfielder,1991-10-17,right,178.0,71.0,682
+101847,M. Carcela-González,Mehdi,Carcela-González,Midfielder,1989-07-01,left,176.0,67.0,5083
+364005,F. Valverde,Federico Santiago,Valverde Dipetta,Midfielder,1998-07-22,right,181.0,76.0,677
+3563,Isco,Francisco Román,Alarcón Suárez,Midfielder,1992-04-21,right,176.0,79.0,675
+3566,Camacho,Ignacio,Camacho Barnola,Midfielder,1990-03-07,right,183.0,77.0,2451
+3568,Recio,José Luis,García del Pozo,Midfielder,1991-01-11,right,182.0,79.0,683
+3571,Joaquín,Joaquín,Sánchez Rodríguez,Midfielder,1981-07-21,right,179.0,75.0,684
+3572,Portillo,Francisco,Portillo Soler,Midfielder,1990-06-13,right,169.0,60.0,698
+3573,J. Toulalan,Jérémy,Toulalan,Midfielder,1983-09-10,right,183.0,86.0,
+3595,Beñat,Beñat,Etxebarria Urkiaga,Midfielder,1987-02-19,right,177.0,76.0,678
+3645,Chory Castro,Gonzalo,Castro Irizábal,Midfielder,1984-09-14,left,178.0,77.0,683
+3650,Tomás Pina,Tomás,Pina Isla,Midfielder,1987-10-14,right,185.0,75.0,696
+3676,Illarramendi,Asier,Illarramendi Andonegi,Midfielder,1990-03-08,right,179.0,75.0,687
+3677,Rubén Pardo,Rubén,Pardo Gutiérrez,Midfielder,1992-10-22,right,181.0,69.0,687
+3678,Xabi Prieto,Xabier,Prieto Argarate,Midfielder,1983-08-29,right,187.0,76.0,
+3680,Zurutuza,David,Zurutuza Veillet,Midfielder,1986-07-19,right,186.0,79.0,687
+3704,P. Diop,Papakouli,Diop,Midfielder,1986-03-19,right,179.0,77.0,701
+3705,Adrián,Adrián ,González Morales,Midfielder,1988-05-25,left,183.0,77.0,683
+3708,Jairo Samperio,Jairo,Samperio Bustara,Midfielder,1993-07-11,right,173.0,66.0,714
+265864,N. Maksimović,Nemanja,Maksimović,Midfielder,1995-01-26,right,184.0,75.0,674
+265865,S. Milinković-Savić,Sergej,Milinković-Savić,Midfielder,1995-02-27,right,192.0,80.0,3162
+134797,Hernani,Hernani,Azevedo Júnior,Midfielder,1994-03-27,right,188.0,77.0,3782
+3736,F. Zuculini,Franco,Zuculini,Midfielder,1990-09-05,right,176.0,68.0,3194
+167641,S. Lobotka,Stanislav,Lobotka,Midfielder,1994-11-22,right,170.0,64.0,692
+3803,Sergi Darder,Sergi,Darder Moll,Midfielder,1993-12-22,right,180.0,71.0,691
+397033,B. Soumaré,Boubakary,Soumaré,Midfielder,1999-02-27,right,188.0,82.0,3776
+397046,H. Aouar,Houssem,Aouar,Midfielder,1998-06-30,right,175.0,70.0,3766
+3843,F. Orellana,Fabián Ariel,Orellana Valenzuela,Midfielder,1986-01-27,right,168.0,64.0,701
+102157,Y. Gazinskiy,Yury,Gazinskiy,Midfielder,1989-07-20,right,184.0,75.0,14072
+69400,M. Badelj,Milan,Badelj,Midfielder,1989-02-25,right,186.0,76.0,3162
+3866,M. Iturra,Manuel Rolando,Iturra Urrutia,Midfielder,1984-06-23,right,174.0,73.0,683
+69404,M. Kovačić,Mateo,Kovačić,Midfielder,1994-05-06,right,178.0,77.0,1610
+101604,P. Wernbloom,Pontus,Wernbloom,Midfielder,1986-06-25,right,187.0,85.0,
+3934,N. El Zhar,Nabil,El Zhar,Midfielder,1986-08-27,right,171.0,66.0,712
+4009,M. Lacen,Mehdi,Lacen,Midfielder,1984-03-15,left,176.0,70.0,683
+4013,Rubén Pérez,Rubén Salvador,Pérez Del Mármol,Midfielder,1989-04-26,right,178.0,73.0,712
+4014,Pedro León,Pedro León,Sánchez Gil,Midfielder,1986-11-24,right,183.0,73.0,701
+4015,Pablo Sarabia,Pablo,Sarabia García,Midfielder,1992-05-11,left,178.0,70.0,680
+397303,Ferrán Torres,Ferrán,Torres García,Midfielder,2000-02-29,right,183.0,77.0,674
+364641,S. Pontisso,Simone,Pontisso,Midfielder,1997-03-20,right,186.0,75.0,3163
+364644,A. Dioussé,Assane,Dioussé El Hadji,Midfielder,1997-09-20,left,175.0,68.0,3782
+299154,S. Moutoussamy,Samuel,Moutoussamy,Midfielder,1996-08-12,left,176.0,71.0,3770
+331923,K. N'Doram,Kevin,N'Doram,Midfielder,1996-01-22,right,185.0,77.0,19830
+4256,Aleix Vidal,Aleix,Vidal Parreu,Midfielder,1989-08-21,right,177.0,70.0,676
+4278,Borja García,Borja,García Freire,Midfielder,1990-11-02,right,175.0,72.0,756
+22566,A. Florenzi,Alessandro ,Florenzi,Midfielder,1991-03-11,right,173.0,67.0,3158
+4332,Javi Fuego,Javier,Fuego Martínez,Midfielder,1984-01-04,right,182.0,75.0,682
+4343,Dani Pacheco,Daniel,Pacheco Lobato,Midfielder,1991-01-05,right,168.0,65.0,698
+82644,D. Pavelka,David,Pavelka,Midfielder,1991-05-18,right,185.0,75.0,4551
+4361,Javi Castellano,Javi,Castellano Betancor,Midfielder,1987-11-02,right,181.0,70.0,714
+4362,Momo,Jerónimo,Figueroa Cabrera,Midfielder,1982-07-15,left,179.0,70.0,714
+4363,Vicente Gómez,José Vicente,Gómez Umpiérrez,Midfielder,1988-08-31,left,186.0,78.0,714
+4365,Roque Mesa,Roque,Mesa Quevedo,Midfielder,1989-06-07,right,171.0,73.0,680
+4375,Vitolo,Víctor,Machín Pérez,Midfielder,1989-11-02,right,184.0,79.0,679
+364860,Rodri,Rodrigo,Hernández Cascante,Midfielder,1996-06-22,right,190.0,78.0,682
+101623,D. Glushakov,Denis,Glushakov,Midfielder,1987-01-27,right,182.0,82.0,13888
+4488,Saúl,Saúl,Ñíguez Esclapez,Midfielder,1994-11-21,left,184.0,76.0,679
+4509,Omar Mascarell,Omar,Mascarell González,Midfielder,1993-02-02,right,181.0,74.0,2462
+4511,Pedro Mosquera,Pedro,Mosquera Parada,Midfielder,1988-04-21,left,184.0,76.0,677
+4513,D. Cheryshev,Denis,Cheryshev,Midfielder,1990-12-26,left,179.0,74.0,674
+70093,João Moutinho,João Filipe,Iria Santos Moutinho,Midfielder,1986-09-08,right,170.0,61.0,1629
+70095,C. Rodríguez,Cristian Gabriel,Rodríguez Barrotti,Midfielder,1985-09-30,left,177.0,84.0,15633
+70096,J. Rodríguez,James David,Rodríguez Rubio,Midfielder,1991-07-12,left,180.0,75.0,2444
+70120,Javi García,Francisco Javier ,García Fernández,Midfielder,1987-02-08,right,186.0,82.0,684
+70122,N. Matić,Nemanja,Matić,Midfielder,1988-08-01,left,194.0,84.0,1611
+70123,A. Witsel,Axel ,Witsel,Midfielder,1989-01-12,right,188.0,81.0,2447
+4593,Sergio Mora,Sergio,Mora Sánchez,Midfielder,1979-08-30,right,182.0,73.0,
+70156,A. Carrillo,André Martín,Carrillo Díaz,Midfielder,1991-06-14,right,181.0,78.0,16467
+299557,Á. Nagy,Ádám,Nagy,Midfielder,1995-06-17,right,178.0,74.0,3166
+4683,A. Szymanowski,Alexander,Szymanowski,Midfielder,1988-10-13,left,175.0,65.0,712
+299618,N. Nández,Nahitan Michel,Nández Acosta,Midfielder,1995-12-28,right,171.0,69.0,12057
+234138,J. Repas,Jan,Repas,Midfielder,1997-03-19,right,171.0,68.0,3783
+266917,A. Traoré,Adama,Traoré,Midfielder,1995-06-28,left,180.0,72.0,19830
+134369,M. Meyer,Max ,Meyer,Midfielder,1995-09-18,right,173.0,67.0,2449
+4814,A. Aguilar,Abel Enrique,Aguilar Tapia,Midfielder,1985-01-06,right,186.0,82.0,12394
+135913,Rony Lopes,Marcos Paulo,Mesquita Lopes,Midfielder,1995-12-28,left,174.0,68.0,19830
+70403,Adrien Silva,Adrien Sebastian,Perruchet Silva,Midfielder,1989-03-15,right,175.0,69.0,1631
+4879,Carles Gil,Carles,Gil de Pareja Vicent,Midfielder,1992-11-22,left,171.0,64.0,677
+4911,Jozabed,Jozabed,Sánchez Ruiz,Midfielder,1991-03-08,right,180.0,67.0,692
+332605,Ramadan Sobhi,Ramadan,Sobhi,Midfielder,1997-01-23,right,183.0,72.0,1673
+136011,M. Gaćinović,Mijat,Gaćinović,Midfielder,1995-02-08,right,175.0,66.0,2462
+37714,Y. El Ghanassy,Yassine,El Ghanassy,Midfielder,1990-07-12,right,173.0,73.0,3770
+37725,C. Kouyaté,Cheikhou,Kouyaté,Midfielder,1989-12-21,right,193.0,78.0,1628
+37732,L. Biglia,Lucas Rodrigo,Biglia,Midfielder,1986-01-30,right,178.0,74.0,3157
+37734,G. Gillet,Guillaume,Gillet,Midfielder,1984-03-09,right,186.0,79.0,12509
+4969,Tana,Pedro Tanausú,Domínguez Placeres,Midfielder,1990-09-20,right,169.0,69.0,714
+37762,William Carvalho,William,Silva de Carvalho,Midfielder,1992-04-07,right,187.0,83.0,684
+37796,D. Miličević,Danijel,Miličević,Midfielder,1986-01-05,right,171.0,61.0,3777
+3441,Gabi,Gabriel,Fernández Arenas,Midfielder,1983-07-10,right,181.0,74.0,679
+37836,M. Lestienne,Maxime,Lestienne,Midfielder,1992-06-17,left,176.0,63.0,683
+234527,A. Halilović,Alen,Halilović,Midfielder,1996-06-18,left,170.0,65.0,714
+5195,Omar Ramos,Julián Omar,Ramos Suárez,Midfielder,1988-01-26,left,175.0,66.0,
+38015,S. Peeters,Stef,Peeters,Midfielder,1992-02-09,left,188.0,74.0,3783
+38021,K. De Bruyne,Kevin,De Bruyne,Midfielder,1991-06-28,right,181.0,68.0,1625
+5290,Mikel Rico,Mikel,Rico Moreno,Midfielder,1984-11-04,right,178.0,73.0,678
+70834,Guilherme,Guilherme,Costa Marques,Midfielder,1991-05-21,left,170.0,70.0,3219
+38084,B. Bjarnason,Birkir,Bjarnason,Midfielder,1988-05-27,right,178.0,75.0,1614
+103682,R. Zobnin,Roman,Zobnin,Midfielder,1994-02-11,right,182.0,72.0,13888
+70965,João Mário,João Mário,Naval da Costa Eduardo ,Midfielder,1993-01-19,right,173.0,67.0,3161
+365880,D. Kamada,Daichi,Kamada,Midfielder,1996-08-05,right,180.0,72.0,2462
+5542,Dani García,Daniel,García Carrillo,Midfielder,1990-05-24,right,180.0,75.0,701
+443324,Douglas Luiz,Douglas Luiz,Soares de Paulo,Midfielder,1998-05-09,right,178.0,65.0,756
+300669,A. Balić,Andrija,Balić,Midfielder,1997-08-11,right,180.0,71.0,3163
+5791,Juanpi,Juan Pablo,Añor Acosta,Midfielder,1994-01-24,left,175.0,67.0,683
+333571,L. Torreira,Lucas,Torreira Di Pascua,Midfielder,1996-02-11,right,168.0,64.0,1609
+5907,Sergi Samper,Sergi,Samper Montaña,Midfielder,1995-01-20,right,181.0,71.0,714
+366374,K. Soni,Kévin Olivier,Soni,Midfielder,1998-04-17,left,182.0,77.0,756
+366401,A. Zambo Anguissa,André-Frank,Zambo Anguissa,Midfielder,1995-11-16,right,184.0,78.0,3771
+282804,K. Laimer,Konrad,Laimer,Midfielder,1997-05-27,right,180.0,72.0,2975
+366542,J. Reine-Adelaide,Jeff,Reine-Adelaide,Midfielder,1998-01-17,right,183.0,75.0,3799
+366571,F. Maouassa,Christ Emmanuel Faitout,Maouassa,Midfielder,1998-07-06,left,170.0,74.0,3774
+279555,Iván Alejo,Iván,Alejo Peralta,Midfielder,1995-02-10,right,186.0,77.0,701
+235555,R. Loftus-Cheek,Ruben,Loftus-Cheek,Midfielder,1996-01-23,right,191.0,83.0,1610
+366760,L. Coulibaly,Lassana,Coulibaly,Midfielder,1996-04-10,right,175.0,67.0,3799
+399576,T. Stavitski,Timo,Stavitski,Midfielder,1999-07-17,right,180.0,80.0,3783
+6370,Eraso,Javier,Eraso Goñi,Midfielder,1990-03-22,right,180.0,71.0,712
+399673,E. Rolón,Esteban,Rolón,Midfielder,1995-03-25,right,175.0,70.0,683
+399676,Pablo Fornals,Pablo,Fornals Malla,Midfielder,1996-02-22,right,179.0,72.0,682
+367146,N. Janvier,Nicolas,Janvier,Midfielder,1998-08-11,right,173.0,71.0,3774
+101704,A. Yusupov,Artur,Yusupov,Midfielder,1989-09-01,right,180.0,73.0,13897
+269060,P. Hernández,Pedro Pablo,Hernández,Midfielder,1986-10-24,left,185.0,81.0,692
+246928,W. Barrios,Wílmar Enrique,Barrios Terán,Midfielder,1993-10-16,right,178.0,74.0,12057
+105333,Willian,Willian,Borges da Silva,Midfielder,1988-08-09,right,175.0,75.0,1610
+105334,Douglas Costa,Douglas ,Costa de Souza,Midfielder,1990-09-14,left,170.0,65.0,3159
+105339,Fernandinho,Fernando Luiz,Rosa,Midfielder,1985-05-04,right,179.0,67.0,1625
+269189,B. Kapustka,Bartosz,Kapustka,Midfielder,1996-12-23,right,179.0,62.0,2453
+105378,Y. Konoplyanka,Yevhen,Konoplyanka,Midfielder,1989-09-29,right,178.0,78.0,2449
+138174,K. Linetty,Karol,Linetty,Midfielder,1995-02-02,right,176.0,73.0,3164
+367621,D. Geiger,Dennis,Geiger,Midfielder,1998-06-10,right,172.0,65.0,2482
+105612,S. Rybalka,Serhiy,Rybalka,Midfielder,1990-04-01,right,176.0,70.0,4513
+269490,F. Kath,Florian,Kath,Midfielder,1994-10-21,left,184.0,74.0,2453
+138493,V. Yurchenko,Vladlen,Yurchenko,Midfielder,1994-01-22,right,181.0,74.0,
+86340,C. Sánchez,Carlos Andrés,Sánchez Arcosa,Midfielder,1984-12-02,right,170.0,66.0,5655
+7585,Manu García,Manuel Alejandro,García Sánchez,Midfielder,1986-04-26,left,182.0,74.0,696
+302550,Brais Méndez,Brais,Méndez Portela,Midfielder,1997-01-07,left,187.0,,692
+499200,B. Vérité,Benjamin,Vérité,Midfielder,1999-04-21,,,,3776
+302600,S. Serdar,Suat,Serdar,Midfielder,1997-04-11,right,183.0,75.0,2460
+40550,Paulinho,José Paulo,Bezzera Maciel Júnior,Midfielder,1988-07-25,right,182.0,71.0,9174
+40614,Guilherme,Guilherme,dos Santos Torres,Midfielder,1991-04-05,right,179.0,77.0,677
+7864,F. Coquelin,Francis,Coquelin,Midfielder,1991-05-13,right,178.0,74.0,674
+302798,F. Cassata,Francesco,Cassata,Midfielder,1997-07-16,right,183.0,75.0,3315
+401104,T. Rodríguez,Thomas,Rodríguez,Midfielder,1996-04-05,right,183.0,76.0,9624
+237268,M. Grujić,Marko,Grujić,Midfielder,1996-04-13,right,191.0,82.0,1612
+237269,S. Lukić,Saša,Lukić,Midfielder,1996-08-13,right,183.0,77.0,695
+7898,J. Obi Mikel,John Michael,Nchekwube Obinna,Midfielder,1987-04-22,right,188.0,83.0,9132
+7926,Nani,Luís Carlos,Almeida da Cunha,Midfielder,1986-11-17,right,177.0,72.0,3162
+7934,J. Lingard,Jesse,Lingard,Midfielder,1992-12-15,right,174.0,65.0,1611
+7936,P. Pogba,Paul,Pogba,Midfielder,1993-03-15,right,191.0,84.0,1611
+7964,J. Henderson,Jordan Brian,Henderson,Midfielder,1990-06-17,right,182.0,67.0,1612
+7965,Lucas Leiva,Lucas ,Pezzini Leiva,Midfielder,1987-01-09,right,179.0,73.0,3162
+7986,M. Abeid,Mehdi,Abeid,Midfielder,1992-08-06,right,178.0,77.0,3804
+40756,Casemiro,Carlos Henrique,Casimiro,Midfielder,1992-02-23,right,185.0,84.0,675
+40800,Ganso,Paulo Henrique,Chagas de Lima,Midfielder,1989-10-12,left,184.0,78.0,680
+40806,Felipe Anderson,Felipe ,Anderson Pereira Gomes,Midfielder,1993-04-15,right,178.0,69.0,3162
+335763,J. Sambia,Salomon Junior,Sambia,Midfielder,1996-09-07,right,185.0,73.0,3787
+3543,Borja Valero,Borja,Valero Iglesias,Midfielder,1985-01-12,right,175.0,73.0,3161
+434142,F. Caligara,Fabrizio,Caligara,Midfielder,2000-04-12,left,180.0,70.0,3173
+368642,G. Crociata,Giovanni,Crociata,Midfielder,1997-08-11,right,174.0,67.0,3197
+8200,S. N'Zonzi,Steven N'Kemboanza Mike Christopher,N'Zonzi,Midfielder,1988-12-15,right,196.0,75.0,3158
+8213,Rubén Rochina,Rubén ,Rochina Naixes,Midfielder,1991-03-23,left,182.0,76.0,695
+8249,M. Fellaini,Marouane,Fellaini-Bakkioui,Midfielder,1987-11-22,right,194.0,85.0,1611
+8287,L. Modrić,Luka,Modrić,Midfielder,1985-09-09,right,172.0,66.0,675
+41056,Thiago Mendes,Thiago Henrique,Mendes Ribeiro,Midfielder,1992-03-15,right,176.0,78.0,3776
+8291,Sandro,Sandro ,Ranieri Guimarães Cordeiro,Midfielder,1989-03-15,right,187.0,75.0,3219
+8315,N. de Jong,Nigel,de Jong,Midfielder,1984-11-30,right,174.0,72.0,2460
+8317,David Silva,David Josué,Jiménez Silva,Midfielder,1986-01-08,left,173.0,67.0,1625
+8323,Denis Suárez,Denis,Suárez Fernández,Midfielder,1994-01-06,right,176.0,69.0,676
+8410,M. Jedinak,Mile,Jedinak,Midfielder,1984-08-03,right,188.0,78.0,1614
+8464,F. Delph,Fabian,Delph,Midfielder,1989-11-21,left,174.0,60.0,1625
+139548,O. Onazi,Ogenyi Eddy,Onazi,Midfielder,1992-12-25,right,173.0,73.0,4488
+8525,Ahmed El Mohamady,Ahmed Eissa ,El Mohamady Abdel Fattah,Midfielder,1987-09-09,right,183.0,78.0,1614
+8529,S. Larsson,Sebastian,Larsson,Midfielder,1985-06-06,right,178.0,70.0,6716
+8533,S. Sessègnon,Stéphane,Sessègnon,Midfielder,1984-06-01,right,172.0,72.0,4494
+8625,V. Moses,Victor,Moses,Midfielder,1990-12-12,right,177.0,75.0,1610
+402014,N. Zanellato,Niccolò,Zanellato,Midfielder,1998-06-24,right,187.0,80.0,3197
+8899,A. Kačaniklić,Alexander,Kačaniklić,Midfielder,1991-08-13,left,181.0,72.0,3770
+33032,K. Grosicki,Kamil,Grosicki,Midfielder,1988-06-08,right,180.0,78.0,1672
+140085,A. Živković,Andrija,Živković,Midfielder,1996-07-11,left,169.0,70.0,9607
+140125,N. Radoja,Nemanja,Radoja,Midfielder,1993-02-06,right,186.0,77.0,692
+9080,A. Taarabt,Adel,Taarabt,Midfielder,1989-05-24,right,182.0,77.0,3193
+173213,M. Stendera,Marc,Stendera,Midfielder,1995-12-10,right,173.0,73.0,2462
+116269,D. Laxalt,Diego Sebastián,Laxalt Suárez,Midfielder,1993-02-07,left,178.0,66.0,3157
+501018,R. Caumet,Romain,Caumet,Midfielder,1999-04-13,,174.0,71.0,3787
+337225,R. Aarons,Rolando,Aarons,Midfielder,1995-11-16,left,175.0,67.0,3194
+271888,S. Salles Lamonge,Sébastien,Salles Lamonge,Midfielder,1996-01-28,right,170.0,67.0,3774
+345707,B. Özcan,Berkay,Özcan,Midfielder,1998-02-15,right,180.0,79.0,2445
+566942,E. Loiodice,Enzo,Loiodice,Midfielder,2000-11-27,left,176.0,60.0,3804
+239294,J. Mauri,José,Mauri,Midfielder,1996-05-16,right,169.0,63.0,3157
+116345,F. Píriz,Facundo Julián,Píriz González,Midfielder,1990-03-27,right,187.0,81.0,3787
+272234,M. Dräger,Mohamed,Dräger,Midfielder,1996-06-25,right,178.0,70.0,2453
+141172,J. Aholou,Jean Eudès,Aholou,Midfielder,1994-03-20,left,186.0,71.0,3779
+10113,A. Benali,Ahmed,Benali,Midfielder,1992-02-07,right,173.0,73.0,3197
+272280,G. Gaudino,Gianluca,Gaudino,Midfielder,1996-11-11,right,175.0,65.0,3165
+272363,M. Dahoud,Mahmoud,Dahoud,Midfielder,1996-01-01,right,177.0,69.0,2447
+337903,E. Rexhbecaj,Elvis,Rexhbecaj,Midfielder,1997-11-01,left,182.0,75.0,2451
+436250,V. Pollet,Valère,Pollet,Midfielder,1997-06-27,,177.0,71.0,3776
+43051,Gabriel,Gabriel,Appelt Pires,Midfielder,1993-09-18,left,187.0,82.0,712
+272436,N. Sarenren-Bazee,Noah-Joel,Sarenren-Bazee,Midfielder,1996-08-21,right,182.0,70.0,2455
+272440,M. Eggestein,Maximilian,Eggestein,Midfielder,1996-12-08,right,181.0,75.0,2443
+207001,J. Correa,Carlos Joaquín,Correa,Midfielder,1994-08-13,right,188.0,77.0,680
+43196,Somália,Wergiton,do Rosário Calmon,Midfielder,1988-09-28,right,180.0,73.0,3780
+207143,Fabinho,Fábio Henrique,Tavares,Midfielder,1993-10-23,right,188.0,78.0,19830
+207164,B. N'Diaye,Papa Alioune,N'Diaye,Midfielder,1990-10-27,right,180.0,76.0,1639
+40726,Allan,Allan,Marques Loureiro,Midfielder,1991-01-08,right,175.0,74.0,3187
+139080,W. Cartagena,Wilder José,Cartagena Mendoza,Midfielder,1994-09-23,right,179.0,72.0,15416
+43515,Andrei Girotto,Andrei,Girotto,Midfielder,1992-02-17,right,186.0,77.0,3770
+404219,M. Cuisance,Mickaël,Cuisance,Midfielder,1999-08-16,left,181.0,73.0,2454
+437011,H. Mahou,Hicham,Mahou,Midfielder,1999-07-02,right,180.0,77.0,3775
+240445,Andreas Pereira,Andreas,Hoelgebaum Pereira,Midfielder,1996-01-01,right,178.0,72.0,674
+404333,P. Mbodji,Pape Sane,Mbodji,Midfielder,1997-09-20,,183.0,71.0,698
+11152,M. Dembélé,Moussa Sidi Yaya,Dembélé,Midfielder,1987-07-16,left,185.0,88.0,1624
+11155,B. Ruiz,Bryan,Ruiz González,Midfielder,1985-08-18,left,188.0,82.0,5655
+400558,Chuca,Víctor,Moya Martínez,Midfielder,1997-06-10,right,182.0,74.0,682
+101857,Y. Zhirkov,Yuri,Zhirkov,Midfielder,1983-08-20,left,180.0,75.0,13885
+208089,I. Fossum,Iver,Fossum,Midfielder,1996-07-15,right,180.0,73.0,2455
+356903,S. Özcan,Salih,Özcan,Midfielder,1998-01-11,right,180.0,74.0,2463
+339192,M. Vitale,Mattia,Vitale,Midfielder,1997-10-01,left,177.0,70.0,3204
+356908,D. Burnic,Dzenis,Burnic,Midfielder,1998-05-22,left,181.0,70.0,2445
+127537,L. Milivojević,Luka,Milivojević,Midfielder,1991-04-07,right,186.0,80.0,1628
+437636,J. Deminguet,Jessy,Deminguet,Midfielder,1998-01-07,left,178.0,74.0,3783
+273819,Xeka,Miguel Ângelo,da Silva Rocha,Midfielder,1994-11-10,right,186.0,79.0,3804
+470517,L. Goudiaby,Lemouya,Goudiaby,Midfielder,1997-01-09,right,178.0,69.0,3777
+372316,M. Benger,Marcel,Benger,Midfielder,1998-07-02,right,188.0,73.0,2454
+77558,G. Sigurðsson,Gylfi Þór,Sigurðsson,Midfielder,1989-09-08,right,186.0,77.0,1623
+208652,V. Lazaro,Valentino,Lazaro,Midfielder,1996-03-24,right,178.0,75.0,2457
+208716,A. Schöpf,Alessandro,Schöpf,Midfielder,1994-02-07,right,178.0,73.0,2449
+339812,Pape Diop,Pape Cheik,Diop Gueye,Midfielder,1997-08-08,right,180.0,68.0,3766
+372627,K. Sanson,Killian,Sanson,Midfielder,1997-06-07,right,173.0,64.0,3787
+274344,B. Santamaria,Baptiste,Santamaria,Midfielder,1995-03-09,right,183.0,73.0,3799
+241647,S. Ezatolahi,Saeid,Ezatolahi Afagh,Midfielder,1996-10-01,right,190.0,78.0,13897
+241676,R. Gagliardini,Roberto,Gagliardini,Midfielder,1994-04-07,right,188.0,77.0,3161
+372752,Carlos Soler,Carlos,Soler Barragán,Midfielder,1997-01-02,right,180.0,76.0,674
+340019,Gerson,Gerson,Santos da Silva,Midfielder,1997-05-20,left,175.0,66.0,3158
+209014,F. Boulaya,Farid,Boulaya,Midfielder,1993-02-25,right,180.0,65.0,3777
+209028,A. Thomasson,Adrien,Thomasson,Midfielder,1993-12-10,right,177.0,72.0,3770
+444439,V. Janjičić,Vasilije,Janjičić,Midfielder,1998-11-02,right,180.0,82.0,2450
+372915,A. Harit,Amine,Harit,Midfielder,1997-06-18,right,179.0,67.0,2449
+209086,M. Sanson,Morgan,Sanson,Midfielder,1994-08-18,right,180.0,73.0,3771
+209091,C. Tolisso,Corentin,Tolisso,Midfielder,1994-08-03,right,181.0,78.0,2444
+209117,A. Rabiot,Adrien,Rabiot,Midfielder,1995-04-03,left,188.0,71.0,3767
+241945,P. Sisto,Pione,Sisto Ifolo Emirmija,Midfielder,1995-02-04,right,171.0,64.0,692
+471348,W. McKennie,Weston ,McKennie,Midfielder,1998-08-28,right,185.0,84.0,2449
+209209,F. Tait,Flavien,Tait,Midfielder,1993-02-02,right,175.0,70.0,3799
+209211,J. Nkololo,Michaël Jordan,Nkololo,Midfielder,1992-11-09,right,183.0,71.0,3783
+45579,Everton Luiz,Everton Luiz,Guimaraes Bilher,Midfielder,1988-05-24,right,173.0,73.0,3204
+373350,R. Hack,Robin,Hack,Midfielder,1998-08-27,right,176.0,69.0,2482
+406156,V. Thill,Vincent,Thill,Midfielder,2000-02-04,left,168.0,60.0,3777
+95010,H. Yamaguchi,Hotaru,Yamaguchi,Midfielder,1990-06-10,right,173.0,72.0,12811
+471771,I. Faraj,Imad,Faraj,Midfielder,1999-02-11,right,172.0,67.0,3776
+275243,S. Khaoui,Saîf-Eddine,Khaoui,Midfielder,1995-04-27,left,182.0,68.0,3771
+275293,Samu García,Samuel,García Sánchez,Midfielder,1990-07-13,right,179.0,73.0,683
+373636,V. Sierro,Vincent,Sierro,Midfielder,1995-10-08,right,185.0,75.0,2453
+373817,E. Massouema,Eden,Massouema,Midfielder,1997-06-29,right,184.0,71.0,3804
+210044,E. Dier,Eric ,Dier,Midfielder,1994-01-15,right,188.0,90.0,1624
+406682,A. Lookman,Ademola,Lookman,Midfielder,1998-07-18,right,174.0,78.0,2975
+13484,D. Alli,Bamidele,Alli,Midfielder,1996-04-11,right,188.0,80.0,1624
+374013,A. Diawara,Amadou,Diawara,Midfielder,1997-07-17,right,184.0,74.0,3187
+374118,Q. Boisgard,Quentin,Boisgard,Midfielder,1997-03-17,right,174.0,75.0,3780
+144766,N. Bentaleb,Nabil,Bentaleb,Midfielder,1994-11-24,left,187.0,78.0,2449
+340920,L. Blas,Ludovic,Blas,Midfielder,1997-12-31,left,180.0,73.0,3785
+112253,M. Fabián,Marco Jhonfai,Fabián De La Mora,Midfielder,1989-07-21,right,170.0,65.0,2462
+145030,C. Stanko,Caleb,Stanko,Midfielder,1993-07-26,right,180.0,81.0,2453
+341752,Marc Roca,Marc,Roca Junqué,Midfielder,1996-11-26,left,184.0,74.0,691
+112459,H. Herrera,Héctor Miguel,Herrera López,Midfielder,1990-04-19,right,180.0,74.0,9606
+243588,Bruno Fernandes,Bruno Miguel,Borges Fernandes,Midfielder,1994-09-08,right,179.0,69.0,9608
+112556,J. Aquino,Javier Ignacio,Aquino Carmona,Midfielder,1990-02-11,right,168.0,59.0,15417
+101953,A. Erokhin,Aleksandr,Erokhin,Midfielder,1989-10-13,right,195.0,79.0,13885
+342075,N. Haas,Nicolas,Haas,Midfielder,1996-01-23,right,178.0,74.0,3172
+7869,O. Özyakup,Oğuzhan,Özyakup,Midfielder,1992-09-23,right,180.0,75.0,4489
+407699,D. Avounou,Bel Durel,Avounou,Midfielder,1997-09-25,left,179.0,71.0,3783
+375001,I. Sangaré,Ibrahim,Sangaré,Midfielder,1997-12-02,right,191.0,77.0,3780
+388928,Amr Warda,Amr Medhat,Warda,Midfielder,1993-09-17,right,176.0,70.0,12510
+14692,P. Bargfrede,Philipp,Bargfrede,Midfielder,1989-03-03,right,174.0,71.0,2443
+14696,Z. Junuzović,Zlatko,Junuzović,Midfielder,1987-09-26,right,172.0,69.0,2443
+14706,A. Hunt,Aaron,Hunt,Midfielder,1986-09-04,left,183.0,73.0,2450
+14722,Luiz Gustavo,Luiz Gustavo,Dias,Midfielder,1987-07-23,left,187.0,78.0,3771
+14723,T. Kroos,Toni,Kroos,Midfielder,1990-01-04,right,183.0,76.0,675
+14726,F. Ribéry,Franck Bilal,Ribéry,Midfielder,1983-04-07,right,170.0,72.0,2444
+14727,A. Robben,Arjen,Robben,Midfielder,1984-01-23,left,180.0,80.0,2444
+14754,C. Gentner,Christian,Gentner,Midfielder,1985-08-14,right,189.0,81.0,2445
+14757,Z. Kuzmanović,Zdravko,Kuzmanović,Midfielder,1987-09-22,right,185.0,81.0,683
+14758,I. Traoré,Ibrahima,Traoré,Midfielder,1988-04-21,left,171.0,61.0,2454
+14770,G. Castro,Gonzalo,Castro Randon,Midfielder,1987-06-11,right,172.0,74.0,2447
+276920,V. Vada,Valentín,Vada,Midfielder,1996-03-06,right,175.0,71.0,3772
+14781,L. Bender,Lars,Bender,Midfielder,1989-04-27,right,185.0,81.0,2446
+14785,Renato Augusto,Renato ,Soares de Oliveira Augusto,Midfielder,1988-02-08,right,186.0,86.0,9130
+14786,K. Bellarabi,Karim,Bellarabi,Midfielder,1990-04-08,right,183.0,80.0,2446
+14802,M. Bakalorz,Marvin,Bakalorz,Midfielder,1989-09-13,right,180.0,78.0,2455
+14804,J. Błaszczykowski,Jakub,Błaszczykowski,Midfielder,1985-12-14,right,176.0,77.0,2451
+14806,M. Götze,Mario,Götze,Midfielder,1992-06-03,right,176.0,75.0,2447
+14808,İ. Gündoğan,İlkay,Gündoğan,Midfielder,1990-10-24,right,180.0,80.0,1625
+14812,I. Perišić,Ivan,Perišić,Midfielder,1989-02-02,right,186.0,80.0,3161
+14816,S. Kagawa,Shinji,Kagawa,Midfielder,1989-03-17,right,175.0,68.0,2447
+14836,T. Inui,Takashi,Inui,Midfielder,1988-06-02,right,169.0,63.0,684
+14838,C. Kramer,Christoph,Kramer,Midfielder,1991-02-19,right,191.0,76.0,2454
+14862,J. Draxler,Julian,Draxler,Midfielder,1993-09-20,right,187.0,72.0,3767
+14863,M. Höger,Marco,Höger,Midfielder,1989-09-16,right,182.0,83.0,2463
+14864,L. Holtby,Lewis Harry,Holtby,Midfielder,1990-09-18,left,176.0,72.0,2450
+14866,Jurado,José Manuel,Jurado Marín,Midfielder,1986-06-29,right,174.0,76.0,691
+14900,G. Kačar,Gojko,Kačar,Midfielder,1987-01-26,right,185.0,85.0,
+14903,T. Rincón,Tomás Eduardo,Rincón Hernández,Midfielder,1988-01-13,right,177.0,76.0,3185
+14905,P. Skjelbred,Per Ciljan,Skjelbred,Midfielder,1987-06-16,right,175.0,74.0,2457
+14929,M. Hasebe,Makoto,Hasebe,Midfielder,1984-01-18,right,180.0,72.0,2462
+14938,M. Arnold,Maximilian,Arnold,Midfielder,1994-05-27,left,184.0,74.0,2451
+14940,Vieirinha,Adelino André ,Vieira Freitas,Midfielder,1986-01-24,right,172.0,70.0,12510
+244357,B. Zungu,Bongani,Zungu,Midfielder,1992-10-09,right,184.0,76.0,3789
+14989,D. Caligiuri,Daniel,Caligiuri,Midfielder,1988-01-15,right,182.0,80.0,2449
+14997,J. Schmid,Jonathan,Schmid,Midfielder,1990-06-26,right,179.0,79.0,2481
+14998,J. Schuster,Julian,Schuster,Midfielder,1985-04-15,right,189.0,80.0,
+15012,H. Nordtveit,Håvard,Nordtveit,Midfielder,1990-06-21,right,188.0,83.0,2482
+15015,M. Zimmermann,Matthias,Zimmermann,Midfielder,1992-06-16,right,177.0,76.0,2445
+15050,M. Schmiedebach,Manuel,Schmiedebach,Midfielder,1988-12-05,right,171.0,70.0,2455
+342743,L. Tousart,Lucas,Tousart,Midfielder,1997-04-29,right,185.0,83.0,3766
+139075,R. Tapia,Renato Fabrizio,Tapia Cortijo,Midfielder,1995-07-28,right,182.0,78.0,12
+15076,O. Şahan,Olcay,Şahan,Midfielder,1987-05-26,right,179.0,71.0,4488
+15129,D. Didavi,Daniel,Didavi,Midfielder,1990-02-21,left,180.0,78.0,2451
+15131,M. Frantz,Mike,Frantz,Midfielder,1986-10-14,right,182.0,80.0,2453
+15141,A. Esswein,Alexander,Esswein,Midfielder,1990-03-25,right,183.0,85.0,2457
+15188,J. Baumgartlinger,Julian,Baumgartlinger,Midfielder,1988-01-02,right,183.0,82.0,2446
+15191,Y. Mallı,Yunus,Mallı,Midfielder,1992-02-24,right,179.0,72.0,2451
+15192,N. Müller,Nicolai,Müller,Midfielder,1987-09-25,right,173.0,66.0,2450
+15193,E. Polanski,Eugen,Polanski,Midfielder,1986-03-17,right,183.0,78.0,
+15194,M. Risse,Marcel,Risse,Midfielder,1989-12-17,right,183.0,75.0,2463
+15225,S. Maier,Sebastian,Maier,Midfielder,1993-09-18,right,179.0,68.0,2455
+40767,João Schmidt,João Felipe,Schmidt Urbano,Midfielder,1993-05-19,left,184.0,82.0,3172
+15253,M. Lehmann,Matthias,Lehmann,Midfielder,1983-05-28,right,179.0,75.0,2463
+15256,P. Schwegler,Pirmin,Schwegler,Midfielder,1987-03-09,right,178.0,74.0,2455
+15276,M. Weiser,Mitchell,Weiser,Midfielder,1994-04-21,right,176.0,67.0,2457
+211885,André Gomes,André Filipe,Tavares Gomes,Midfielder,1993-07-30,right,188.0,84.0,676
+15278,C. Clemens,Christian,Clemens,Midfielder,1991-08-04,right,179.0,79.0,2463
+15282,S. Peszko,Sławomir,Peszko,Midfielder,1985-02-19,right,173.0,69.0,13559
+15285,O. Roshi,Odise,Roshi,Midfielder,1991-05-22,right,187.0,80.0,13898
+15317,L. Bittencourt,Leonardo,Bittencourt,Midfielder,1993-12-19,right,171.0,63.0,2463
+146459,M. Meza,Maximiliano Eduardo,Meza,Midfielder,1992-12-15,right,180.0,77.0,12062
+15430,N. Höfler,Nicolas,Höfler,Midfielder,1990-03-09,right,181.0,78.0,2453
+15455,J. Geis,Johannes,Geis,Midfielder,1993-08-17,right,181.0,81.0,680
+15456,F. Klaus,Felix,Klaus,Midfielder,1992-09-13,right,179.0,79.0,2455
+277629,P. Lees Melou,Pierre,Lees Melou,Midfielder,1993-05-25,right,185.0,69.0,3775
+15487,J. Haberer,Janik,Haberer,Midfielder,1994-04-02,right,186.0,78.0,2453
+146583,J. Brandt,Julian,Brandt,Midfielder,1996-05-02,right,183.0,82.0,2446
+15524,H. Çalhanoğlu,Hakan,Çalhanoğlu,Midfielder,1994-02-08,right,178.0,76.0,3157
+401277,Bruno Jordão,Bruno André,Cavaco Jordão,Midfielder,1998-10-12,right,180.0,73.0,3162
+408827,B. Srarfi,Bassem ,Srarfi,Midfielder,1997-06-25,left,176.0,71.0,3775
+15695,M. Heller,Marcel,Heller,Midfielder,1986-02-12,right,176.0,70.0,2481
+15777,D. Baier,Daniel,Baier,Midfielder,1984-05-18,right,176.0,78.0,2481
+15781,Ja-Cheol Koo,Ja-Cheol,Koo,Midfielder,1989-02-27,right,183.0,79.0,2481
+15782,J. Morávek,Jan,Morávek,Midfielder,1989-11-01,right,180.0,77.0,2481
+15804,F. Johnson,Fabian,Johnson,Midfielder,1987-12-11,right,183.0,74.0,2454
+15810,D. Kaiser,Dominik,Kaiser,Midfielder,1988-09-16,right,171.0,67.0,2975
+15811,S. Rudy,Sebastian,Rudy,Midfielder,1990-02-28,right,180.0,74.0,2444
+15812,S. Salihović,Sejad,Salihović,Midfielder,1984-10-08,left,182.0,79.0,
+15813,T. Strobl,Tobias,Strobl,Midfielder,1990-05-12,right,188.0,77.0,2454
+15937,D. Demme,Diego,Demme,Midfielder,1991-11-21,right,170.0,68.0,2975
+15942,L. Rupp,Lukas,Rupp,Midfielder,1991-01-08,right,178.0,73.0,2482
+376474,M. Ndockyt,Merveille Valthy Streeker,Ndockyt,Midfielder,1998-07-20,right,178.0,63.0,698
+16027,F. Bartels,Fin,Bartels,Midfielder,1987-02-07,right,176.0,69.0,2443
+212644,G. Escalante,Gonzalo,Escalante,Midfielder,1993-03-27,right,182.0,76.0,701
+16110,K. Kampl,Kevin,Kampl,Midfielder,1990-10-09,right,178.0,67.0,2975
+278383,Álvaro Jiménez,Álvaro José,Jiménez Guerrero,Midfielder,1995-05-19,right,176.0,62.0,
+16303,D. Latza,Danny,Latza,Midfielder,1989-12-07,right,179.0,78.0,2460
+114624,P. Hurtado,Christopher Paolo César,Hurtado Huertas,Midfielder,1990-07-27,right,176.0,72.0,4498
+344075,Iñigo Córdoba,Iñigo,Córdoba Kerejeta,Midfielder,1997-03-13,left,180.0,74.0,678
+245807,F. Bahlouli,Farès,Bahlouli,Midfielder,1995-04-08,right,182.0,82.0,3776
+16432,Caiuby,Caiuby Francisco,da Silva,Midfielder,1988-07-14,left,184.0,85.0,2481
+114813,C. Cueva,Christian Alberto,Cueva Bravo,Midfielder,1991-11-23,right,169.0,61.0,14072
+16609,D. Blum,Danny,Blum,Midfielder,1991-01-07,left,184.0,81.0,2462
+278813,S. Bastien,Samuel,Bastien,Midfielder,1996-09-26,right,177.0,73.0,3165
+246061,F. Bernardeschi,Federico,Bernardeschi,Midfielder,1994-02-16,left,183.0,75.0,3159
+246063,S. Sensi,Stefano,Sensi,Midfielder,1995-08-05,right,168.0,62.0,3315
+302799,R. Mandragora,Rolando,Mandragora,Midfielder,1997-06-29,left,183.0,75.0,3197
+22380,M. Benassi,Marco,Benassi,Midfielder,1994-09-08,right,184.0,80.0,3176
+213364,G. De Arrascaeta,Giorgian Daniel,De Arrascaeta Benedetti,Midfielder,1994-06-01,right,172.0,70.0,5640
+278913,J. Kayembe,Joris,Kayembe Ditu ,Midfielder,1994-08-08,left,182.0,73.0,3770
+213387,R. Centurión,Adrián Ricardo,Centurión,Midfielder,1993-01-19,right,174.0,70.0,12068
+16826,R. Khedira,Rani,Khedira,Midfielder,1994-01-27,right,188.0,84.0,2481
+82518,V. Darida,Vladimír,Darida,Midfielder,1990-08-08,right,171.0,64.0,2457
+49869,F. Frei,Fabian,Frei,Midfielder,1989-01-08,right,183.0,80.0,6407
+49872,X. Shaqiri,Xherdan,Shaqiri,Midfielder,1991-10-10,left,169.0,72.0,1612
+49873,V. Stocker,Valentin,Stocker,Midfielder,1989-04-12,left,179.0,72.0,6407
+49876,G. Xhaka,Granit,Xhaka,Midfielder,1992-09-27,left,185.0,82.0,1609
+17136,J. Gondorf,Jérôme,Gondorf,Midfielder,1988-06-26,right,175.0,76.0,2443
+49982,A. Abrashi,Amir,Abrashi,Midfielder,1990-03-27,right,172.0,71.0,2453
+49991,R. Freuler,Remo,Freuler,Midfielder,1992-04-15,right,181.0,77.0,3172
+246633,M. Zaccagni,Mattia,Zaccagni,Midfielder,1995-06-16,right,176.0,68.0,3194
+221333,K. Demirbay,Kerem,Demirbay,Midfielder,1993-07-03,left,182.0,72.0,2482
+476054,M. Ćavar,Marijan,Ćavar,Midfielder,1998-02-02,right,180.0,67.0,2462
+50073,A. Ioniţă,Artur,Ioniţă,Midfielder,1990-08-17,right,184.0,73.0,3173
+213948,R. de Paul,Rodrigo Javier,de Paul,Midfielder,1994-05-24,right,178.0,78.0,3163
+101590,A. Dzagoev,Alan,Dzagoev,Midfielder,1990-06-17,right,179.0,75.0,13886
+279538,Marcos Llorente,Marcos,Llorente Moreno,Midfielder,1995-01-30,right,184.0,73.0,675
+279541,E. Zidane,Enzo Alan,Zidane Fernández,Midfielder,1995-03-24,right,185.0,78.0,6434
+279566,Jon Guridi,Jon,Guridi Aldalur,Midfielder,1995-02-28,left,179.0,64.0,687
+214062,Álex Granell,Alejandro,Granell Nogué,Midfielder,1988-08-02,left,175.0,70.0,756
+50264,B. Kukeli,Burim,Kukeli,Midfielder,1984-01-16,left,180.0,72.0,6421
+246946,E. Skhiri,Ellyes,Skhiri,Midfielder,1995-05-10,right,185.0,69.0,3787
+279734,V. Koziello,Vincent,Koziello,Midfielder,1995-10-28,right,168.0,58.0,2463
+247207,Joan Jordán,Joan,Jordán Moreno,Midfielder,1994-07-06,right,185.0,76.0,701
+247219,Víctor Camarasa,Víctor,Camarasa Ferrando,Midfielder,1994-05-28,right,183.0,76.0,684
+247220,Jason,David,Remeseiro Salgueiro,Midfielder,1994-07-06,right,178.0,65.0,695
+247222,Medrán,Álvaro,Medrán Just,Midfielder,1994-03-15,right,177.0,73.0,696
+116170,S. Cristóforo,Sebastián Carlos,Cristóforo Pepe,Midfielder,1993-08-23,right,173.0,70.0,3176
+116171,João Pedro,João Pedro Geraldino,dos Santos Galvão,Midfielder,1992-03-09,right,184.0,73.0,3173
+280115,M. Lopez,Maxime,Lopez,Midfielder,1997-12-04,right,167.0,58.0,3771
+149053,R. Walter,Rémi,Walter,Midfielder,1995-04-26,left,174.0,70.0,3795
+149062,T. Dingomé,Tristan,Dingomé,Midfielder,1991-02-17,left,174.0,71.0,3795
+149074,N. Dirar,Nabil,Dirar,Midfielder,1986-02-25,right,187.0,79.0,4487
+149076,V. Eysseric,Valentin,Eysseric,Midfielder,1992-03-25,right,181.0,73.0,3176
+50812,J. Durmaz,Jimmy,Durmaz,Midfielder,1989-03-22,left,180.0,69.0,3780
+116349,M. Vecino,Matías,Vecino Falero,Midfielder,1991-08-24,right,187.0,82.0,3161
+51004,C. Borges,Celso,Borges Mora,Midfielder,1988-08-27,right,182.0,76.0,4522
+280383,E. Bardhi,Enis,Bardhi,Midfielder,1995-07-02,right,169.0,64.0,695
+51013,R. Quaison,Robin,Quaison,Midfielder,1993-10-09,right,183.0,73.0,2460
+101596,P. Mamaev,Pavel,Mamaev,Midfielder,1988-09-17,right,178.0,70.0,14072
+83836,A. Maxim,Alexandru Iulian,Maxim,Midfielder,1990-07-08,left,178.0,73.0,2460
+51132,E. Forsberg,Emil,Forsberg,Midfielder,1991-10-23,right,179.0,78.0,2975
+51144,V. Claesson,Viktor,Claesson,Midfielder,1992-01-02,right,183.0,79.0,14072
+51145,O. Hiljemark,Oscar,Hiljemark,Midfielder,1992-06-28,right,184.0,73.0,3193
+51151,M. Rohdén,Marcus Christer,Rohdén,Midfielder,1991-05-11,right,182.0,76.0,3197
+346195,Fabián,Fabián,Ruiz Peña,Midfielder,1996-04-03,left,189.0,70.0,684
+18591,J. Hofmann,Jonas,Hofmann,Midfielder,1992-07-14,right,176.0,70.0,2454
+149846,C. Falletti,César Alejandro,Falletti dos Santos,Midfielder,1992-12-02,right,170.0,65.0,3166
+18982,N. Schulz,Nico,Schulz,Midfielder,1993-04-01,left,180.0,78.0,2482
+346908,A. Murgia,Alessandro,Murgia,Midfielder,1996-08-09,right,185.0,78.0,3162
+248632,J. Dompé,Mamadou Jean-Luc,Diarra Dompé ,Midfielder,1995-08-12,right,170.0,65.0,3789
+347200,C. Nkunku,Christopher,Nkunku,Midfielder,1997-11-14,right,178.0,68.0,3767
+101568,R. Shirokov,Roman,Shirokov,Midfielder,1981-07-06,right,183.0,80.0,
+167118,Erik Morán,Erik,Morán Arribas,Midfielder,1991-05-25,right,187.0,74.0,12511
+412897,Dani Raba,Daniel,Raba Antolí,Midfielder,1995-10-29,left,184.0,74.0,682
+3314,Á. di María,Ángel Fabián,di María Hernández,Midfielder,1988-02-14,left,180.0,75.0,3767
+134387,L. Goretzka,Leon ,Goretzka,Midfielder,1995-02-06,right,189.0,79.0,2444
+347593,S. Ingelsson,Svante,Ingelsson,Midfielder,1998-06-14,left,189.0,83.0,3163
+396539,Jaime Sierra,Jaime,Sierra Mateos,Midfielder,1998-03-18,right,175.0,63.0,712
+134397,S. Gnabry,Serge ,Gnabry,Midfielder,1995-07-14,right,175.0,75.0,2482
+282194,L. Bénes,László,Bénes,Midfielder,1997-09-09,left,181.0,72.0,2454
+282445,R. Guerra,Ramiro,Guerra Pereyra,Midfielder,1997-03-21,right,183.0,75.0,682
+282448,Aleix García,Aleix,García Serrano,Midfielder,1997-06-28,right,173.0,74.0,756
+413582,Y. Bissouma,Yves,Bissouma,Midfielder,1996-08-30,right,182.0,80.0,3776
+20401,A. Aquilani,Alberto,Aquilani,Midfielder,1984-07-07,right,186.0,79.0,
+20402,K. Boateng,Kevin-Prince,Boateng,Midfielder,1987-03-06,right,186.0,86.0,2462
+20403,S. Calvano,Simone,Calvano,Midfielder,1993-07-11,right,183.0,75.0,3194
+20404,B. Cristante,Bryan,Cristante,Midfielder,1995-03-03,right,186.0,78.0,3172
+20406,M. Flamini,Mathieu,Flamini,Midfielder,1984-03-07,right,178.0,67.0,
+20410,S. Muntari,Sulley Ali,Muntari,Midfielder,1984-08-27,left,179.0,76.0,
+20414,M. Valoti,Mattia,Valoti,Midfielder,1993-09-06,right,187.0,73.0,3194
+20438,D. De Rossi,Daniele,De Rossi,Midfielder,1983-07-24,right,184.0,83.0,3158
+20443,M. Pjanić,Miralem,Pjanić,Midfielder,1990-04-02,right,180.0,74.0,3159
+217052,R. Steffen,Renato,Steffen,Midfielder,1991-11-03,left,170.0,65.0,2451
+20446,V. Verre,Valerio,Verre,Midfielder,1994-01-11,right,181.0,70.0,3164
+20448,F. Viviani,Federico,Viviani,Midfielder,1992-03-24,right,180.0,75.0,3204
+20468,E. Giaccherini,Emanuele,Giaccherini,Midfielder,1985-05-05,right,167.0,60.0,3165
+20470,C. Marchisio,Claudio,Marchisio,Midfielder,1986-01-19,right,180.0,73.0,
+20472,S. Padoin,Simone,Padoin,Midfielder,1984-03-18,right,179.0,73.0,3173
+20475,A. Vidal,Arturo Erasmo,Vidal Pardo,Midfielder,1987-05-22,right,180.0,75.0,2444
+20496,Danilo Pereira,Danilo Luís,Hélio Pereira,Midfielder,1991-09-09,right,187.0,83.0,9606
+20523,R. Álvarez,Ricardo Gabriel,Álvarez,Midfielder,1988-04-12,left,188.0,84.0,3164
+20525,J. Obi,Joel,Chukwuma Obi,Midfielder,1991-05-22,left,176.0,71.0,3165
+20526,L. Crisetig,Lorenzo,Crisetig,Midfielder,1993-01-20,left,183.0,80.0,3166
+20529,A. Poli,Andrea,Poli,Midfielder,1989-09-29,right,182.0,77.0,3166
+249926,A. Confais,Alois,Confais,Midfielder,1996-09-07,right,174.0,61.0,3795
+20556,A. Candreva,Antonio,Candreva,Midfielder,1987-02-28,right,180.0,72.0,3161
+20561,S. Lulić,Senad,Lulić,Midfielder,1986-01-18,right,183.0,75.0,3162
+20588,K. Asamoah,Kwadwo,Asamoah,Midfielder,1988-12-09,left,178.0,78.0,3159
+20591,G. Fernandes,Gélson da Conceição Tavares,Fernandes,Midfielder,1986-09-02,right,179.0,70.0,2462
+20623,R. Soriano,Roberto,Soriano,Midfielder,1991-02-08,right,182.0,76.0,682
+20655,L. Rigoni,Luca,Rigoni,Midfielder,1984-12-07,right,185.0,75.0,3193
+20685,R. Krhin,Rene,Krhin,Midfielder,1990-05-21,right,189.0,78.0,3770
+20689,G. Ramírez,Gastón Exequiel,Ramírez Pereyra,Midfielder,1990-12-02,left,183.0,78.0,3164
+86234,E. Pérez,Enzo Nicolás,Pérez,Midfielder,1986-02-22,right,177.0,71.0,12069
+20749,A. Bertolacci,Andrea,Bertolacci,Midfielder,1991-01-11,left,179.0,75.0,3193
+20751,J. Cuadrado,Juan Guillermo,Cuadrado Bello,Midfielder,1988-05-26,right,179.0,71.0,3159
+86301,L. Castro,Lucas ,Nahuel Castro,Midfielder,1989-04-09,right,182.0,78.0,3165
+86309,B. Zuculini,Bruno,Zuculini,Midfielder,1993-04-02,right,178.0,72.0,12069
+20812,A. Acquah,Afriyie,Acquah,Midfielder,1992-01-05,right,179.0,70.0,3185
+20815,A. Barberis,Andrea,Barberis,Midfielder,1993-12-11,right,177.0,72.0,3197
+20816,É. Barreto,Édgar Osvaldo,Barreto Cáceres,Midfielder,1984-07-15,right,180.0,79.0,3164
+134542,N. Mendy,Nampalys,Mendy,Midfielder,1992-06-23,right,168.0,68.0,3775
+20823,F. Vázquez,Franco Damián,Vázquez,Midfielder,1989-02-22,left,186.0,82.0,680
+20845,G. Bonaventura,Giacomo,Bonaventura,Midfielder,1989-08-22,right,180.0,75.0,3157
+20874,A. Cossu,Andrea,Cossu,Midfielder,1980-05-03,right,170.0,65.0,
+20875,D. Dessena,Daniele,Dessena,Midfielder,1987-05-10,right,183.0,75.0,3173
+20876,A. Ekdal,Albin,Ekdal,Midfielder,1989-07-28,right,186.0,75.0,3164
+20879,R. Nainggolan,Radja,Nainggolan,Midfielder,1988-05-04,right,176.0,77.0,3158
+20911,P. Schiattarella,Pasquale,Schiattarella,Midfielder,1987-05-30,right,178.0,68.0,3204
+20935,Rômulo,Rômulo ,Souza Orestes Caldeira,Midfielder,1987-05-22,right,178.0,72.0,3194
+20938,V. Behrami,Valon,Behrami,Midfielder,1985-04-19,right,185.0,78.0,3163
+20943,R. Montolivo,Riccardo,Montolivo,Midfielder,1985-01-18,right,182.0,79.0,3157
+86486,G. Poblete,Gerónimo Gastón,Poblete,Midfielder,1993-01-02,right,173.0,63.0,3777
+20972,D. Di Gennaro,Davide,Di Gennaro,Midfielder,1988-06-16,left,181.0,71.0,3162
+21019,M. Valdifiori,Mirko,Valdifiori,Midfielder,1986-04-21,right,185.0,71.0,3185
+21025,R. Saponara,Riccardo,Saponara,Midfielder,1991-12-21,right,184.0,73.0,3176
+21078,M. Izco,Mariano Julio,Izco,Midfielder,1983-03-13,right,180.0,77.0,
+21148,N. Rigoni,Nicola,Rigoni,Midfielder,1990-11-12,right,185.0,73.0,3165
+21169,B. Džemaili,Blerim,Džemaili,Midfielder,1986-04-12,right,179.0,73.0,3166
+21171,M. Hamšík,Marek,Hamšík,Midfielder,1987-07-27,right,183.0,79.0,3187
+21228,S. Laner,Simon,Laner,Midfielder,1984-01-28,right,183.0,80.0,
+447223,J. Sancho,Jadon,Sancho,Midfielder,2000-03-25,right,178.0,76.0,2447
+101846,M. Boussoufa,Mbark,Boussoufa,Midfielder,1984-08-15,right,168.0,61.0,16927
+363991,Matheus Pereira,Matheus,Pereira da Silva,Midfielder,1998-02-25,left,181.0,69.0,5645
+217874,A. Touré,Abdoulaye,Touré,Midfielder,1994-03-03,right,186.0,88.0,3770
+21282,D. Biondini,Davide,Biondini,Midfielder,1983-01-24,right,180.0,77.0,3315
+21288,Miguel Veloso,Miguel Luís,Pinto Veloso,Midfielder,1986-05-11,left,180.0,78.0,
+21290,S. Sturaro,Stefano,Sturaro,Midfielder,1993-03-09,right,182.0,78.0,3159
+21291,V. Birsa,Valter,Birsa,Midfielder,1986-08-07,left,184.0,81.0,3165
+86828,G. Pizarro,Guido Hernán,Pizarro,Midfielder,1990-02-26,right,186.0,79.0,680
+101856,O. Shatov,Oleg,Shatov,Midfielder,1990-07-29,right,173.0,73.0,14072
+21314,E. Hallfreðsson,Emil,Hallfreðsson,Midfielder,1984-06-29,left,185.0,83.0,3254
+21315,Jorginho,Jorge Luiz,Frello Filho,Midfielder,1991-12-20,right,180.0,65.0,3187
+21350,M. Parolo,Marco,Parolo,Midfielder,1985-01-25,right,186.0,82.0,3162
+21383,M. Verratti,Marco,Verratti,Midfielder,1992-11-05,right,165.0,60.0,3767
+349099,O. Mangala,Orel,Mangala,Midfielder,1998-03-18,right,180.0,78.0,2445
+349102,S. Omeonga,Stephane,Omeonga,Midfielder,1996-03-27,right,177.0,72.0,3193
+21507,D. Baselli,Daniele,Baselli,Midfielder,1992-02-12,right,182.0,70.0,3185
+21517,E. Schiavon,Eros,Schiavon,Midfielder,1983-04-24,right,178.0,74.0,3204
+21564,I. Radovanović,Ivan,Radovanović,Midfielder,1988-08-29,right,186.0,80.0,3165
+54380,O. Selnæs,Ole Kristian,Selnæs,Midfielder,1994-07-07,left,187.0,77.0,3782
+21620,J. Kurtič,Jasmin,Kurtič,Midfielder,1989-01-10,right,186.0,88.0,3204
+119932,Mahmoud Kahraba,Mahmoud Abdul Monem,Abdelhamid Soliman,Midfielder,1994-04-13,right,182.0,76.0,16469
+21678,L. Del Pinto,Lorenzo,Del Pinto,Midfielder,1990-06-17,right,180.0,78.0,3219
+447804,F. Chiesa,Federico,Chiesa,Midfielder,1997-10-25,right,175.0,69.0,3176
+21894,Keko,Sergio,Gontán Gallardo,Midfielder,1991-12-27,right,172.0,66.0,683
+120339,Mohamed Elneny,Mohamed Naser,Elsayed Elneny,Midfielder,1992-07-11,right,180.0,70.0,1609
+3674,Markel Bergara,Markel,Bergara Larrañaga,Midfielder,1986-05-05,right,180.0,74.0,698
+448079,I. Sarr,Ismaïla,Sarr,Midfielder,1998-02-25,right,178.0,68.0,3774
+22099,M. Büchel,Marcel,Büchel,Midfielder,1991-03-18,left,175.0,71.0,3194
+22158,I. Cofie,Isaac,Cofie,Midfielder,1991-09-20,right,180.0,73.0,3193
+22162,F. Magnanelli,Francesco,Magnanelli,Midfielder,1984-11-12,right,181.0,79.0,3315
+22163,S. Missiroli,Simone,Missiroli,Midfielder,1986-05-23,right,191.0,77.0,3315
+284315,M. Rog,Marko,Rog ,Midfielder,1995-07-19,right,180.0,73.0,3187
+218896,O. Duda,Ondrej,Duda,Midfielder,1994-12-05,right,181.0,74.0,2457
+22323,L. Memushaj,Ledian,Memushaj,Midfielder,1986-12-07,right,175.0,71.0,3219
+284469,J. Brekalo,Josip,Brekalo,Midfielder,1998-06-23,right,175.0,70.0,2451
+22381,Daniel Bessa,Daniel,Bessa,Midfielder,1993-01-14,right,178.0,75.0,3193
+22383,A. Duncan,Joseph Alfred,Duncan,Midfielder,1993-03-10,left,178.0,78.0,3315
+120853,F. Sassi,Ferjani,Sassi,Midfielder,1992-03-18,right,177.0,75.0,16054
+415809,F. Depaoli,Fabio,Depaoli,Midfielder,1997-04-24,right,182.0,74.0,3165
+102083,O. Ivanov,Oleg,Ivanov,Midfielder,1986-08-04,right,192.0,87.0,13898
+22695,N. Viola,Benito Nicolas,Viola,Midfielder,1989-10-12,left,180.0,76.0,3219
+3797,Víctor Sánchez,Víctor,Sánchez Mata,Midfielder,1987-09-08,right,174.0,72.0,691
+14729,A. Tymoshchuk,Anatoliy,Tymoshchuk,Midfielder,1979-03-30,right,181.0,70.0,
+285109,F. Kessié,Franck Yannick,Kessié,Midfielder,1996-12-19,right,183.0,76.0,3157
+285139,Nathan,Nathan Allan,de Souza,Midfielder,1996-03-13,right,177.0,73.0,5653
+55990,T. Delaney,Thomas,Delaney,Midfielder,1991-09-03,left,182.0,71.0,2447
+56025,M. Krohn-Dehli,Michael,Krohn-Dehli,Midfielder,1983-06-06,right,170.0,68.0,677
+285457,H. Maïga,Digbo G'nampa Habib,Maïga,Midfielder,1996-01-01,right,181.0,78.0,13905
+23386,L. Rizzo,Luca,Rizzo,Midfielder,1992-04-24,right,185.0,80.0,3172
+23427,M. Fossati,Marco Ezio,Fossati,Midfielder,1992-10-05,right,180.0,73.0,3194
+285590,S. Amrabat,Sofyan,Amrabat,Midfielder,1996-08-21,right,182.0,70.0,12
+220112,Trézéguet,Mahmoud Ibrahim,Hassan,Midfielder,1994-10-01,right,179.0,71.0,4551
+89073,M. Acuña,Marcos Javier,Acuña,Midfielder,1991-10-28,left,172.0,69.0,9608
+56441,L. Lerager,Lukas,Lerager,Midfielder,1993-07-12,right,185.0,80.0,3772
+482491,Z. Youssouf,Zaydou,Youssouf,Midfielder,1999-07-11,left,178.0,70.0,3772
+220359,P. Faragò,Paolo Pancrazio,Faragò,Midfielder,1993-02-12,right,187.0,80.0,3173
+449921,B. Jatta,Bakery,Jatta,Midfielder,1998-06-06,right,184.0,79.0,2450
+253333,A. Blin,Alexis,Blin,Midfielder,1996-09-16,right,184.0,78.0,3780
+89559,C. Aránguiz,Charles Mariano,Aránguiz Sandoval,Midfielder,1989-04-17,left,171.0,71.0,2446
+286223,N. Barella,Nicolò,Barella,Midfielder,1997-02-07,right,172.0,68.0,3173
+286226,M. Locatelli,Manuel,Locatelli,Midfielder,1998-01-08,right,185.0,75.0,3157
+351851,Vagner,Vagner José,Dias Gonçalves,Midfielder,1996-01-10,right,,,3782
+217031,Thomas,Thomas Teye,Partey,Midfielder,1993-06-13,right,185.0,76.0,679
+286388,A. Lusamba,Arnaud,Lusamba,Midfielder,1997-01-04,right,180.0,61.0,3775
+286404,O. Käuper,Ole,Käuper,Midfielder,1997-01-09,right,187.0,77.0,2443
+286448,M. Arambarri,Mauro Wilney,Arambarri Rosa,Midfielder,1995-09-30,right,175.0,74.0,698
+220971,D. Kuzyaev,Daler,Kuzyaev,Midfielder,1993-01-15,right,182.0,74.0,13885
+221039,H. Ziyech,Hakim,Ziyech,Midfielder,1993-03-19,left,180.0,65.0,9
+122832,Salem Al Dawsari,Salem Mohammed,Al Dawsari,Midfielder,1991-08-19,right,171.0,72.0,16467
+57333,R. Sigurjónsson,Rúnar Már,Sigurjónsson,Midfielder,1990-06-18,right,178.0,83.0,6410
+15018,P. Herrmann,Patrick,Herrmann,Midfielder,1991-02-12,right,179.0,70.0,2454
+255320,Boschilia,Gabriel,Boschilia,Midfielder,1996-03-05,left,172.0,63.0,19830
+288091,Marco Asensio,Marco,Asensio Willemsen,Midfielder,1996-01-21,left,182.0,76.0,675
+57480,A. Traustason,Arnór Ingvi,Traustason,Midfielder,1993-04-30,right,182.0,71.0,6709
+90268,E. Pulgar,Erick Antonio,Pulgar Farfán,Midfielder,1994-01-15,right,186.0,83.0,3166
+221376,M. Steinmann,Ville Matti,Steinmann,Midfielder,1995-01-08,right,189.0,79.0,2450
+450784,Óscar Melendo,Óscar,Melendo Jiménez,Midfielder,1997-08-23,left,167.0,63.0,691
+286963,Vesga,Mikel,Vesga Arruti,Midfielder,1993-04-08,left,191.0,84.0,678
+413737,S. Ascacíbar,Santiago Lionel,Ascacíbar,Midfielder,1997-02-25,right,168.0,69.0,2445
+221452,V. Grifo,Vincenzo,Grifo,Midfielder,1993-04-07,right,180.0,72.0,2454
+287003,Benito Ramírez,Benito,Ramírez del Toro,Midfielder,1995-07-11,left,175.0,70.0,714
+93608,E. Kaçe,Ergys,Kaçe,Midfielder,1993-07-08,right,171.0,62.0,12508
+352992,J. Makengo,Jean-Victor,Makengo,Midfielder,1998-06-12,left,177.0,75.0,3775
+222676,Rafa Silva,Rafael Alexandre,Fernandes Ferreira da Silva,Midfielder,1993-05-17,right,171.0,66.0,9607
+25403,J. Ferri,Jordan,Ferri,Midfielder,1992-03-12,right,172.0,70.0,3766
+25405,M. Gonalons,Maxime,Gonalons,Midfielder,1989-03-10,right,187.0,76.0,3158
+25406,Y. Gourcuff,Yoann ,Gourcuff,Midfielder,1986-07-11,right,185.0,82.0,3774
+25407,C. Grenier,Clément,Grenier,Midfielder,1991-01-07,right,186.0,72.0,3785
+25408,K. Källström,Kim,Källström,Midfielder,1982-08-24,left,185.0,79.0,
+25437,B. Matuidi,Blaise,Matuidi,Midfielder,1987-04-09,left,175.0,70.0,3159
+25439,T. Motta,Thiago,Motta,Midfielder,1982-08-28,left,187.0,83.0,
+25440,J. Pastore,Javier Matías,Pastore,Midfielder,1989-06-20,right,187.0,78.0,3767
+25461,R. Boudebouz,Ryad,Boudebouz,Midfielder,1990-02-19,left,177.0,74.0,684
+25467,V. Nogueira,Vincent,Nogueira,Midfielder,1988-01-16,right,170.0,62.0,3779
+25470,S. Prcić,Sanjin,Prcić,Midfielder,1993-11-20,right,181.0,73.0,3774
+25474,R. Camara,Abdoul Razzagui,Camara,Midfielder,1990-02-20,left,178.0,70.0,3785
+91019,J. Quintero,Juan Fernando,Quintero Paniagua,Midfielder,1993-01-18,left,169.0,64.0,12069
+25492,T. Monconduit,Thomas,Monconduit,Midfielder,1991-02-10,right,184.0,83.0,3789
+25503,G. Mandjeck,Georges Constant,Mandjeck,Midfielder,1988-12-09,right,185.0,77.0,3777
+25504,S. Meïté,Soualiho,Meïté,Midfielder,1994-03-17,right,187.0,80.0,3772
+25514,P. Ntep,Paul-Georges,Ntep de Madiba,Midfielder,1992-07-29,right,180.0,82.0,3782
+91064,D. Torres,Daniel Alejandro,Torres Rojas,Midfielder,1989-11-15,right,183.0,81.0,696
+25532,V. Bessat,Vincent,Bessat,Midfielder,1985-11-08,left,178.0,73.0,
+25541,J. Veretout,Jordan,Veretout,Midfielder,1993-03-01,right,178.0,66.0,3176
+25562,M. Amalfitano,Morgan,Amalfitano,Midfielder,1985-03-20,right,176.0,68.0,
+25596,J. Plašil,Jaroslav,Plašil,Midfielder,1982-01-05,right,184.0,71.0,3772
+25598,G. Sertic,Grégory,Sertic,Midfielder,1989-08-05,right,183.0,80.0,3771
+25604,H. Saivet,Henri,Saivet,Midfielder,1990-10-26,right,175.0,73.0,4513
+20653,P. Hetemaj,Perparim,Hetemaj,Midfielder,1986-12-12,right,175.0,76.0,3165
+25616,C. Ben Saada,Chaouki,Ben Saada,Midfielder,1984-07-01,left,170.0,72.0,3795
+25623,G. Kondogbia,Geoffrey,Kondogbia,Midfielder,1993-02-15,left,188.0,80.0,674
+25647,J. Féret,Julien,Féret,Midfielder,1982-07-05,right,187.0,76.0,3783
+25649,Y. M'Vila,Yann,M'Vila,Midfielder,1990-06-29,right,182.0,82.0,3782
+25650,V. Pajot,Vincent,Pajot,Midfielder,1990-09-18,right,180.0,68.0,3782
+25704,F. Balmont,Florent,Balmont,Midfielder,1980-02-02,right,168.0,72.0,3804
+25714,D. Payet,Dimitri ,Payet,Midfielder,1987-03-29,right,175.0,77.0,3771
+25743,B. Sarr,Bouna,Sarr,Midfielder,1992-01-31,right,177.0,65.0,3771
+25764,Y. Cahuzac,Yannick,Cahuzac,Midfielder,1985-01-18,right,178.0,70.0,3780
+25776,W. Khazri,Wahbi,Khazri,Midfielder,1991-02-08,right,182.0,76.0,3782
+25800,É. Didot,Étienne,Didot,Midfielder,1983-07-24,right,176.0,70.0,3785
+25805,F. Tabanou,Franck,Tabanou,Midfielder,1989-01-30,left,178.0,77.0,3785
+25826,B. André,Benjamin,André,Midfielder,1990-08-03,right,180.0,76.0,3774
+25829,P. Lasne,Paul,Lasne,Midfielder,1989-01-16,left,186.0,77.0,3787
+25835,F. Sammaritano,Frédéric,Sammaritano,Midfielder,1986-03-23,right,162.0,65.0,3804
+25859,I. Diomandé,Ismaël Tiémoko,Diomandé,Midfielder,1992-08-28,right,183.0,82.0,3783
+25861,J. Guilavogui,Josuha,Guilavogui,Midfielder,1990-09-19,right,188.0,77.0,2451
+25871,Y. Ravet,Yoric,Ravet,Midfielder,1989-09-12,right,178.0,74.0,2453
+25888,F. Fajr,Fayçal,Fajr,Midfielder,1988-08-01,right,178.0,72.0,3783
+25891,B. Nivet,Benjamin,Nivet,Midfielder,1977-01-02,right,178.0,75.0,3795
+25938,C. Charrier,Charly,Charrier,Midfielder,1986-05-27,right,181.0,79.0,
+25939,M. Diallo,Moustapha Elhadji,Diallo,Midfielder,1986-05-14,right,192.0,78.0,3785
+25941,T. Giresse,Thibault,Giresse,Midfielder,1981-05-25,left,172.0,68.0,
+25942,G. Imbula,Gilbert Gianelli,Imbula Wanga,Midfielder,1992-09-12,left,186.0,84.0,3780
+25995,B. Stambouli,Benjamin,Stambouli,Midfielder,1990-08-13,right,180.0,82.0,2449
+25998,Y. Belhanda,Younès,Belhanda,Midfielder,1990-02-25,right,175.0,74.0,14503
+25999,R. Cabella,Rémy,Cabella,Midfielder,1990-03-08,right,171.0,68.0,3782
+26000,B. Dabo,Bryan,Dabo,Midfielder,1992-02-18,right,186.0,81.0,3176
+26032,C. Doukouré,Cheick,Doukouré,Midfielder,1992-09-11,right,180.0,75.0,695
+26033,Y. Jouffre,Yann,Jouffre,Midfielder,1984-07-23,left,176.0,74.0,
+26065,J. Martin,Jonas,Martin,Midfielder,1990-04-09,right,184.0,76.0,3779
+26068,L. Puyo,Loïc,Puyo,Midfielder,1988-12-19,left,182.0,77.0,3799
+26100,N. Sliti,Naïm,Sliti,Midfielder,1992-07-27,right,173.0,75.0,3804
+26120,T. Mangani,Thomas,Mangani,Midfielder,1987-04-29,left,183.0,79.0,3799
+26200,Q. Othon,Quentin,Othon,Midfielder,1988-03-27,left,162.0,64.0,3779
+26226,R. Saïss,Romain,Saïss,Midfielder,1990-03-26,left,190.0,76.0,1629
+288415,S. Toufiqui,Sabri,Toufiqui,Midfielder,1997-03-30,,173.0,70.0,3774
+288423,Z. Machach,Zinédine,Machach,Midfielder,1996-01-05,right,184.0,77.0,3187
+26285,A. Gonçalves,Anthony,Gonçalves,Midfielder,1986-03-06,right,178.0,79.0,3779
+26311,R. Amalfitano,Romain,Amalfitano,Midfielder,1989-08-27,right,175.0,72.0,3804
+26314,L. Deaux,Lucas,Deaux,Midfielder,1988-12-26,right,188.0,82.0,3785
+190167,L. Spinazzola,Leonardo,Spinazzola,Midfielder,1993-03-25,right,186.0,75.0,3172
+59126,R. Wallace,Rodney,Wallace Burns,Midfielder,1988-06-17,left,182.0,75.0,32556
+26378,S. Baradji,Sekou,Baradji,Midfielder,1984-04-24,left,183.0,77.0,3789
+26381,B. Corgnet,Benjamin,Corgnet,Midfielder,1987-04-06,right,180.0,74.0,3779
+26384,G. Kakuta,Gaël,Kakuta,Midfielder,1991-06-21,left,173.0,64.0,3789
+26389,Y. Sankharé,Younousse,Sankharé,Midfielder,1989-09-10,left,184.0,80.0,3772
+26414,G. N'Gosso,Guy Adolphe,N'Gosso Massouma,Midfielder,1985-01-11,right,185.0,75.0,
+49981,T. Xhaka,Taulant Ragip,Xhaka,Midfielder,1991-03-28,right,172.0,72.0,6407
+223071,O. Tufan,Ozan,Tufan,Midfielder,1995-03-23,right,179.0,70.0,4487
+26508,R. Cohade,Renaud,Cohade,Midfielder,1984-09-29,right,180.0,74.0,3777
+26512,M. Dossevi,Mathieu,Dossevi,Midfielder,1988-02-12,right,172.0,65.0,3777
+26518,C. Sánchez,Carlos Alberto,Sánchez Moreno,Midfielder,1986-02-06,right,182.0,80.0,1633
+26539,P. Oniangué,Prince,Oniangué,Midfielder,1988-11-04,right,190.0,78.0,3799
+288708,An. Miranchuk,Anton,Miranchuk,Midfielder,1995-10-17,right,183.0,72.0,13887
+69968,M. Brozović,Marcelo,Brozović,Midfielder,1992-11-16,right,181.0,68.0,3161
+26604,Y. Salibur,Yannis,Salibur,Midfielder,1991-01-21,left,177.0,76.0,3785
+26652,D. Wass,Daniel,Wass,Midfielder,1989-05-31,right,181.0,74.0,692
+256084,Kwon Chang-Hoon,Chang-Hoon,Kwon,Midfielder,1994-06-30,left,174.0,69.0,3804
+20850,L. Cigarini,Luca,Cigarini,Midfielder,1986-06-20,right,175.0,72.0,3173
+354547,J. Jankto,Jakub,Jankto,Midfielder,1996-01-19,left,184.0,73.0,3163
+135561,F. Grillitsch,Florian,Grillitsch,Midfielder,1995-08-07,right,187.0,77.0,2482
+223560,L. Öztunali,Levin Mete,Öztunali,Midfielder,1996-03-15,right,184.0,80.0,2460
+26956,N. Benezet,Nicolas,Benezet,Midfielder,1991-02-24,right,170.0,65.0,3785
+125268,Y. Tejeda,Yeltsin Ignacio,Tejeda Valverde,Midfielder,1992-03-17,right,177.0,66.0,6434
+485794,Sergio Arribas,Sergio,Arribas Blázquez,Midfielder,1995-07-07,,,,712
+255738,J. Lerma,Jefferson Andrés,Lerma Solís,Midfielder,1994-10-25,right,179.0,70.0,1659
+256478,D. Cataldi,Danilo,Cataldi,Midfielder,1994-08-06,right,180.0,70.0,3219
+256479,L. Crecco,Luca,Crecco,Midfielder,1995-09-06,left,183.0,80.0,3162
+289359,Y. Aït Bennasser,Youssef,Aït Bennasser,Midfielder,1996-07-07,right,184.0,74.0,19830
+256706,L. Phiri,Lebogang,Phiri,Midfielder,1994-11-09,right,173.0,63.0,3785
+92922,K. Mirallas,Kevin,Mirallas,Midfielder,1987-10-05,right,182.0,70.0,12509
+256776,A. Grgic,Anto,Grgic,Midfielder,1996-11-28,right,188.0,84.0,6421
+93044,S. Darbion,Stéphane,Darbion,Midfielder,1984-03-22,left,183.0,77.0,3795
+289711,N. Keïta,Naby Deco,Keïta,Midfielder,1995-02-10,right,172.0,64.0,2975
+256992,A. Fulgini,Angelo,Fulgini,Midfielder,1996-08-20,right,183.0,71.0,3799
+93339,A. Lila,Andi,Lila,Midfielder,1986-02-12,right,186.0,79.0,12537
+355599,Mikel Oyarzabal,Mikel,Oyarzabal Ugarte,Midfielder,1997-04-21,left,181.0,78.0,687
+257337,M. Frey,Marlon,Frey,Midfielder,1996-03-24,right,180.0,78.0,
+224677,J. Weigl,Julian,Weigl,Midfielder,1995-09-08,right,186.0,72.0,2447
+224680,M. Wolf,Marius,Wolf,Midfielder,1995-05-27,right,187.0,73.0,2462
+224896,G. Holtmann,Gerrit,Holtmann,Midfielder,1995-03-25,left,183.0,77.0,2460
+224971,E. Thommy,Erik,Thommy,Midfielder,1994-08-20,right,174.0,68.0,2445
+388832,Julio Gracia,Julio,Gracia Gallardo,Midfielder,1998-02-10,right,170.0,66.0,684
+257800,A. Golovin,Aleksandr,Golovin,Midfielder,1996-05-30,right,180.0,69.0,19830
+225089,José Luis Morales,José Luis,Morales Nogales,Midfielder,1987-07-23,right,180.0,70.0,695
+356237,G. Lo Celso,Giovani,Lo Celso,Midfielder,1996-04-09,left,177.0,69.0,3767
+520163,Barri,Diego,Hernández Barriuso ,Midfielder,1995-09-19,right,188.0,75.0,698
+28922,T. Lemar,Thomas,Lemar,Midfielder,1995-11-12,left,170.0,58.0,679
+70379,J. Urretavizcaya,Jonathan Matías,Urretavizcaya da Luz,Midfielder,1990-03-19,right,174.0,69.0,15444
+356906,F. Passlack,Felix,Passlack,Midfielder,1998-05-29,right,170.0,74.0,2482
+127534,D. Lazović,Darko,Lazović,Midfielder,1990-09-15,right,181.0,74.0,3193
+94828,G. Shibasaki,Gaku,Shibasaki,Midfielder,1992-05-25,right,175.0,62.0,698
+225948,Rubén Peña,Rubén,Peña Jiménez,Midfielder,1991-07-18,right,170.0,65.0,701
+127685,M. Jojić,Miloš,Jojić,Midfielder,1992-03-19,right,177.0,79.0,2463
+226005,Burgui,Jorge,Franco Alviz,Midfielder,1993-10-29,right,184.0,75.0,696
+21285,J. Kucka,Juraj,Kucka,Midfielder,1987-02-26,right,186.0,84.0,4488
+127796,F. Kostić,Filip,Kostić,Midfielder,1992-11-01,left,184.0,82.0,2450
+226200,M. Lazzari,Manuel,Lazzari,Midfielder,1993-11-29,right,174.0,67.0,3204
+127928,D. Brašanac,Darko,Brašanac,Midfielder,1992-02-12,right,178.0,72.0,712
+29642,G. Peñalba,Gabriel Martín,Peñalba,Midfielder,1984-09-23,right,194.0,91.0,714
+37739,D. Praet,Dennis,Praet,Midfielder,1994-05-14,right,181.0,78.0,3164
+423151,D. Frattesi,Davide,Frattesi,Midfielder,1999-09-22,right,178.0,74.0,3315
+488750,Mozo,Alejandro Gutiérrez,Mozo,Midfielder,1995-04-22,,,,
+292310,L. Mazzitelli,Luca,Mazzitelli,Midfielder,1995-11-15,right,184.0,76.0,3315
+391387,A. Barkok,Aymen,Barkok,Midfielder,1998-05-21,right,188.0,75.0,2462
+391530,C. Pulisic,Christian,Pulisic,Midfielder,1998-09-18,right,172.0,69.0,2447
+391606,T. Ito,Tatsuya,Ito,Midfielder,1997-06-26,right,163.0,59.0,2450
+326523,Dani Ceballos,Daniel,Ceballos Fernández,Midfielder,1996-08-07,right,179.0,70.0,675
+261127,A. Januzaj,Adnan,Januzaj,Midfielder,1995-02-05,left,182.0,75.0,687
+32599,Manuel Fernandes,Manuel Henrique,Tavares Fernandes,Midfielder,1986-02-05,right,176.0,75.0,13887
+327009,Walace,Walace,Souza Silva,Midfielder,1995-04-04,right,188.0,75.0,2450
+359847,Alfonso Pedraza,Alfonso,Pedraza Sag,Midfielder,1996-04-09,left,182.0,75.0,696
+65027,S. Ilsanker,Stefan,Ilsanker,Midfielder,1989-05-18,right,189.0,86.0,2975
+65055,F. Kainz,Florian,Kainz,Midfielder,1992-10-24,right,176.0,71.0,2443
+65084,J. Jantscher,Jakob,Jantscher,Midfielder,1989-01-08,right,181.0,70.0,8742
+228928,A. Marušić,Adam,Marušić,Midfielder,1992-10-17,right,185.0,76.0,3162
+228980,J. Gbamin,Jean-Philippe,Gbamin,Midfielder,1995-09-25,right,186.0,83.0,2460
+65207,R. Zulj,Robert,Zulj,Midfielder,1992-02-05,right,189.0,89.0,2482
+32566,V. Şen,Volkan,Şen,Midfielder,1987-07-07,right,175.0,68.0,
+32652,E. Çolak,Emre,Çolak,Midfielder,1991-05-20,left,169.0,65.0,677
+32656,S. İnan,Selçuk,İnan,Midfielder,1985-02-10,right,182.0,74.0,4492
+262048,Al. Miranchuk,Aleksey,Miranchuk,Midfielder,1995-10-17,left,182.0,74.0,13887
+425925,K. Havertz,Kai,Havertz,Midfielder,1999-06-11,left,186.0,77.0,2446
+425926,A. Maier,Arne,Maier,Midfielder,1999-01-08,right,183.0,79.0,2457
+32798,G. Svensson,Gustav,Svensson,Midfielder,1987-02-07,right,184.0,83.0,8067
+361511,V. Pimentel,Valentin Enrique,Pimentel Armuelles,Midfielder,1991-05-30,right,185.0,77.0,17918
+100140,J. Góralski,Jacek,Góralski,Midfielder,1992-09-21,right,172.0,66.0,9311
+264476,M. Torabi,Mehdi,Torabi,Midfielder,1994-09-10,right,185.0,70.0,10771
+231713,F. Bradarić,Filip,Bradarić,Midfielder,1992-01-11,right,185.0,77.0,3173
+265318,E. Fernandes,Edimilson,Fernandes,Midfielder,1996-04-15,right,190.0,70.0,3176
+101666,A. McGeady,Aiden,McGeady,Midfielder,1986-04-04,right,177.0,71.0,1632
+7979,S. Ferguson,Shane,Ferguson,Midfielder,1991-02-12,left,178.0,66.0,1638
+135114,P. Højbjerg,Pierre-Emile,Højbjerg,Midfielder,1995-08-05,right,185.0,84.0,1619
+299121,Jae-Sung Lee,Jae-Sung,Lee,Midfielder,1992-08-10,left,180.0,70.0,2496
+70292,J. Ogu,John Ogochukwu,Ogu,Midfielder,1988-04-20,left,192.0,84.0,13271
+487023,Abdullah Al Khaibari,Abdullah,Al Khaibari,Midfielder,1996-08-16,right,175.0,66.0,16472
+114762,É. Flores,Édison Michael,Flores Peralta,Midfielder,1994-05-14,left,170.0,70.0,15411
+86411,A. Cooper,Armando Enrique,Cooper Whitaker,Midfielder,1987-11-26,right,173.0,72.0,11564
+105341,T. Stepanenko,Taras,Stepanenko,Midfielder,1989-08-08,right,181.0,75.0,14504
+40335,Fred,Frederico,Rodrigues Santos,Midfielder,1993-03-05,left,169.0,64.0,1611
+122696,Abdulmalek Al Khaibri,Abdulmalek Abdullah,Al Khaibri,Midfielder,1986-03-13,right,177.0,73.0,16467
+171628,O. Karavaev,Oleksandr,Karavaev,Midfielder,1992-06-02,right,173.0,65.0,14536
+7870,A. Ramsey,Aaron,Ramsey,Midfielder,1990-12-26,right,183.0,76.0,1609
+7871,T. Rosický,Tomáš ,Rosický,Midfielder,1980-10-04,right,179.0,72.0,null
+7928,M. Carrick,Michael,Carrick,Midfielder,1981-07-28,right,188.0,74.0,null
+61425,M. Milligan,Mark ,Milligan,Midfielder,1985-08-04,right,180.0,78.0,8514
+8246,R. Barkley,Ross,Barkley,Midfielder,1993-12-05,right,189.0,76.0,1610
+8286,M. Luongo,Massimo ,Luongo,Midfielder,1992-09-25,right,176.0,66.0,1650
+8346,W. Hoolahan,Wesley,Hoolahan,Midfielder,1982-05-20,left,168.0,71.0,1627
+8372,Z. Gera,Zoltán,Gera,Midfielder,1979-04-22,right,182.0,75.0,null
+8498,A. King,Andy,King,Midfielder,1988-10-29,right,184.0,79.0,1631
+8530,J. McClean,James,McClean,Midfielder,1989-04-22,left,180.0,70.0,1639
+8531,D. Meyler,David ,Meyler,Midfielder,1989-05-29,right,189.0,81.0,1637
+401861,J. Rodriguez,José Luis,Rodriguez,Midfielder,1998-06-19,left,178.0,70.0,9492
+8744,G. Whelan,Glenn ,Whelan,Midfielder,1984-01-13,right,183.0,80.0,1614
+8745,D. Whitehead,Dean,Whitehead,Midfielder,1982-01-12,right,183.0,77.0,null
+8773,O. Norwood,Oliver,Norwood,Midfielder,1991-04-12,right,175.0,69.0,1636
+8980,J. Hendrick,Jeff,Hendrick,Midfielder,1992-01-31,right,185.0,79.0,1646
+9283,H. Arter,Harry,Arter,Midfielder,1989-12-28,right,178.0,70.0,10529
+107623,Yo-Han Go,Yo-Han,Go,Midfielder,1988-03-10,right,170.0,65.0,14780
+9620,C. Evans,Corry,Evans,Midfielder,1990-07-30,right,180.0,69.0,1621
+105371,R. Rotan,Ruslan,Rotan,Midfielder,1981-10-29,right,174.0,67.0,null
+75292,G. Lovrencsics,Gergő,Lovrencsics,Midfielder,1988-09-01,right,177.0,77.0,10183
+51625,Seon-Min Moon,Seon-Min,Moon,Midfielder,1992-06-09,right,172.0,68.0,14779
+105503,S. Sydorchuk,Serhiy,Sydorchuk,Midfielder,1991-05-02,right,189.0,80.0,14503
+33082,Á. Elek,Ákos,Elek,Midfielder,1988-07-21,left,193.0,91.0,10984
+240070,H. Winks,Harry,Winks,Midfielder,1996-02-02,right,176.0,74.0,1624
+11150,S. Sidwell,Steven James,Sidwell,Midfielder,1982-12-14,right,178.0,80.0,null
+11270,S. Morsy,Sam,Morsy,Midfielder,1991-09-10,right,175.0,76.0,1635
+77521,A. Gunnarsson,Aron Einar,Gunnarsson,Midfielder,1989-04-22,right,177.0,70.0,10529
+77548,J. Allen,Joe,Allen,Midfielder,1990-03-14,right,168.0,62.0,1639
+77550,L. Britton,Leon,Britton,Midfielder,1982-09-16,right,167.0,65.0,null
+241564,O. Zinchenko,Oleksandr,Zinchenko,Midfielder,1996-12-15,left,175.0,64.0,1625
+143802,D. Cotterill,David,Cotterill,Midfielder,1987-12-04,right,175.0,71.0,null
+91502,A. Uribe,Andrés Mateus,Uribe Villa,Midfielder,1991-03-21,right,182.0,71.0,15405
+61407,T. Rogić,Tom,Rogić,Midfielder,1992-12-16,left,188.0,80.0,8508
+209567,Se-Jong Ju,Se-Jong,Ju,Midfielder,1990-10-30,right,174.0,68.0,22034
+373469,M. Varešanović,Mak,Varešanović,Midfielder,1998-08-28,right,184.0,75.0,null
+242492,D. Ndong,Didier ,Ndong,Midfielder,1994-06-17,right,179.0,75.0,null
+78991,O. Ebrahimi,Omid,Ebrahimi,Midfielder,1987-09-16,right,177.0,72.0,16442
+284147,Mohammed Kanno,Mohammed,Kanno,Midfielder,1994-09-22,right,192.0,73.0,16467
+144713,P. Hrošovský,Patrik,Hrošovský,Midfielder,1992-04-22,right,174.0,69.0,11255
+7888,N. Chalobah,Nathaniel,Chalobah,Midfielder,1994-12-12,right,185.0,80.0,1644
+237274,N. Radonjić,Nemanja,Radonjić,Midfielder,1996-02-15,right,185.0,76.0,3771
+139078,P. Aquino,Pedro Jesús,Aquino Sánchez,Midfielder,1995-04-13,left,175.0,72.0,15424
+15196,Z. Stieber,Zoltán,Stieber,Midfielder,1988-10-16,left,175.0,67.0,7852
+114764,A. Polo,Andy Jorman,Polo Andrade,Midfielder,1994-09-29,right,175.0,72.0,8113
+245364,L. Sané,Leroy,Sané,Midfielder,1996-01-11,left,184.0,76.0,1625
+284267,É. Gutiérrez,Érick Gabriel,Gutiérrez Galaviz,Midfielder,1995-06-15,left,176.0,70.0,11
+114723,Y. Yotún,Víctor Yoshimar,Yotún Flores,Midfielder,1990-04-07,left,173.0,68.0,8068
+122918,Hussain Al Mogahwi,Hussain,Al Mogahwi,Midfielder,1988-03-24,right,174.0,76.0,16465
+82230,J. Greguš,Ján,Greguš,Midfielder,1991-01-29,right,189.0,70.0,7452
+336178,J. Gallardo,Jesús Daniel,Gallardo Vasconcelos,Midfielder,1994-08-15,left,176.0,76.0,15444
+49997,S. Zuber,Steven,Zuber,Midfielder,1991-08-17,right,182.0,79.0,2482
+8370,C. Brunt,Chris,Brunt,Midfielder,1984-12-14,left,187.0,85.0,1627
+83752,L. Sânmărtean,Lucian Iulian,Sânmărtean,Midfielder,1980-03-13,right,176.0,70.0,null
+83753,N. Stanciu,Nicolae Claudiu,Stanciu,Midfielder,1993-05-07,right,169.0,71.0,11241
+83953,O. Hoban,Ovidiu Ştefan,Hoban,Midfielder,1982-12-27,right,183.0,83.0,11611
+18550,E. Can,Emre,Can,Midfielder,1994-01-12,right,184.0,82.0,3159
+20593,R. Pereyra,Roberto Maximiliano,Pereyra,Midfielder,1991-01-07,right,182.0,77.0,1644
+21104,M. Basha,Migjen Xhevat,Basha,Midfielder,1987-01-05,right,180.0,72.0,12520
+80019,S. Dallas,Stuart,Dallas,Midfielder,1991-04-19,right,183.0,81.0,1630
+119981,Shikabala,Mahmoud Abdel Razek,Fadlallah,Midfielder,1986-03-05,left,180.0,73.0,12532
+120167,Abdallah Said,Abdallah Mahmoud El Said,Bekhit,Midfielder,1985-07-13,right,175.0,71.0,16465
+293128,A. Khalil,Ahmed ,Khalil,Midfielder,1994-12-21,right,187.0,80.0,16225
+55988,C. Bolaños,Christian,Bolaños Navarro,Midfielder,1984-05-17,right,175.0,70.0,16834
+241077,Y. Bárcenas,Edgar Yoel,Bárcenas Herrera,Midfielder,1993-10-23,right,175.0,75.0,789
+8436,D. Edwards,David,Edwards,Midfielder,1986-02-03,right,183.0,78.0,1637
+14939,A. Dejagah,Ashkan,Dejagah,Midfielder,1986-07-05,right,181.0,78.0,10788
+122577,Taisir Al Jassim,Taisir Jabir,Al Jassim,Midfielder,1984-07-25,right,169.0,69.0,16474
+9525,N. McGinn,Niall,McGinn,Midfielder,1987-07-20,right,183.0,75.0,8518
+122847,Salman Al Faraj,Salman Mohammed,Al Faraj,Midfielder,1989-08-01,left,179.0,63.0,16467
+122888,Yahya Al Shehri,Yahya Sulaiman,Al Shehri,Midfielder,1990-06-26,left,164.0,60.0,16470
+25706,I. Gueye,Idrissa Gana,Gueye,Midfielder,1989-09-26,right,174.0,72.0,1623
+233276,S. Fridjónsson,Samúel Kári,Fridjónsson,Midfielder,1996-02-22,right,181.0,76.0,7092
+125260,D. Guzmán,David Alberto,Guzmán Pérez,Midfielder,1990-02-18,right,178.0,79.0,8113
+139393,Abdullah Otayf,Abdullah Ibrahim,Otayf,Midfielder,1992-08-03,right,177.0,66.0,16467
+354041,M. Ben Amor,Mohamed Amine,Ben Amor,Midfielder,1992-05-03,right,184.0,75.0,16231
+354043,G. Chaalali,Ghilane,Chaalali,Midfielder,1994-02-28,right,179.0,72.0,16232
+59083,G. Gómez,Gabriel Enrique,Gómez Girón,Midfielder,1984-05-29,right,189.0,76.0,12401
+86414,A. Godoy,Aníbal Cesis,Godoy,Midfielder,1990-02-10,left,182.0,75.0,7851
+125452,J. Venegas,Johan Alberto,Venegas Ulloa,Midfielder,1988-11-27,right,183.0,77.0,16834
+27412,C. N'Doye,Cheikh,N'Doye,Midfielder,1986-03-29,right,192.0,90.0,3799
+237836,V. Amiri,Vahid,Amiri,Midfielder,1988-04-02,left,179.0,75.0,4488
+32706,R. Azofeifa,Rándall,Azofeifa Corrales,Midfielder,1984-12-30,right,183.0,82.0,16843
+20596,G. Torje,Gabriel Andrei,Torje,Midfielder,1989-11-22,right,169.0,65.0,4513
+122615,Hattan Bahbir,Hattan,Bahbir,Midfielder,1992-07-16,right,170.0,66.0,16472
+225324,R. Kurzawa,Rafał,Kurzawa,Midfielder,1993-01-29,left,182.0,73.0,3789
+61492,D. Petratos,Dimitri,Petratos,Midfielder,1992-11-10,right,175.0,78.0,8313
+258162,Renato Sanches,Renato Júnior,Luz Sanches,Midfielder,1997-08-18,right,176.0,70.0,2444
+258408,J. Leborgne,Jordan,Leborgne,Midfielder,1995-09-29,right,173.0,63.0,null
+94650,G. Haraguchi,Genki,Haraguchi,Midfielder,1991-05-09,right,177.0,68.0,2455
+61962,Sung-Yeung Ki,Sung-Yeung,Ki,Midfielder,1989-01-24,right,186.0,75.0,1613
+61988,S. Davis,Steven,Davis,Midfielder,1985-01-01,right,173.0,72.0,1619
+217872,J. Iloki,Jules,Iloki,Midfielder,1992-01-14,right,172.0,69.0,null
+94922,R. Oshima,Ryota,Oshima,Midfielder,1993-01-23,right,168.0,64.0,12812
+437417,Tarek Hamed,Tarek,Hamed,Midfielder,1988-10-24,right,179.0,74.0,27533
+403613,D. Arzani,Daniel,Arzani,Midfielder,1999-01-04,right,171.0,73.0,8508
+62389,A. Mooy,Aaron,Mooy,Midfielder,1990-09-15,right,174.0,68.0,1673
+95299,Min-Woo Kim,Min-Woo,Kim,Midfielder,1990-02-25,left,174.0,66.0,14777
+95490,Woo-Young Jung,Woo-Young,Jung,Midfielder,1989-12-14,right,186.0,78.0,16449
+62743,J. Irvine,Jackson,Irvine,Midfielder,1993-03-07,right,189.0,80.0,1672
+31528,N. Kanté,N'Golo,Kanté,Midfielder,1991-03-29,right,168.0,68.0,1610
+294695,T. Ndombèlé,Tanguy,Ndombèlé Alvaro,Midfielder,1996-12-28,right,181.0,76.0,3766
+562846,M. Adopo,Michel Ndary,Adopo,Midfielder,2000-07-19,right,187.0,,3713
+540634,L. Ndreu,Luis,Ndreu,Midfielder,1999-05-20,right,,,3724
+530642,B. Kone,Ben Lhassine,Kone,Midfielder,2000-03-14,left,,,3713
+423597,A. Miceli,Alessio,Miceli,Midfielder,1999-08-31,right,179.0,74.0,3535
+422555,A. Colpani,Andrea,Colpani,Midfielder,1999-05-11,left,,,3715
+399181,T. Bolis,Thomas,Bolis,Midfielder,1998-08-02,right,,,3183
+354470,E. Torrasi,Emanuele,Torrasi,Midfielder,1999-03-16,right,180.0,,26542
+22565,M. Eramo,Mirko,Eramo,Midfielder,1989-07-12,right,184.0,75.0,3404
+16922,O. Kragl,Oliver,Kragl,Midfielder,1990-05-12,left,180.0,77.0,3222
+20690,S. Taïder,Saphir Sliti,Taïder,Midfielder,1992-02-29,right,180.0,73.0,8142
+69658,P. Brlek,Petar,Brlek,Midfielder,1994-01-29,right,180.0,74.0,6433
+22864,L. Mora,Luca,Mora,Midfielder,1988-05-10,left,183.0,80.0,3205
+238832,L. Garritano,Luca,Garritano,Midfielder,1994-02-11,right,172.0,67.0,3311
+138402,D. Ivan,Dávid,Ivan,Midfielder,1995-02-26,right,173.0,68.0,3231
+220341,R. Chibsah,Yussif Raman,Chibsah,Midfielder,1993-03-10,right,178.0,72.0,3254
+252473,S. Gustafson,Samuel,Gustafson,Midfielder,1995-01-11,right,186.0,79.0,3194
+270034,A. Bellemo,Alessandro,Bellemo,Midfielder,1995-08-07,right,182.0,77.0,3309
+293198,A. Romero,Hermes Aristóteles,Romero,Midfielder,1995-10-18,right,186.0,83.0,3197
+340085,C. Suljić,Ćazim,Suljić,Midfielder,1996-10-29,right,178.0,73.0,3291
+345817,V. Valenčič,Vitja,Valenčič,Midfielder,1999-03-12,right,177.0,76.0,11953
+347019,A. Marcucci,Andrea,Marcucci,Midfielder,1999-02-07,right,173.0,67.0,31889
+346551,I. Hagi,Ianis,Hagi,Midfielder,1998-10-22,left,178.0,68.0,11797
+351009,F. Melegoni,Filippo,Melegoni,Midfielder,1999-02-18,right,186.0,74.0,3199
+352717,S. Štefanec,Šimon,Štefanec,Midfielder,1998-09-05,right,178.0,73.0,3195
+403264,M. Kingsley,Michael,Kingsley Dogo,Midfielder,1999-08-26,right,176.0,70.0,3179
+412915,X. Emmers,Xian,Emmers,Midfielder,1999-07-20,right,178.0,72.0,3235
+415687,J. Valencia,Juan Manuel,Valencia Aponzá,Midfielder,1998-06-20,right,185.0,79.0,3166
+461671,G. Volpicelli,Giovanni,Volpicelli,Midfielder,1999-09-24,right,175.0,69.0,3219
+483978,G. Borello,Giuseppe,Borello,Midfielder,1999-04-28,left,167.0,60.0,3291
+485463,A. Donnarumma,Alessio,Donnarumma,Midfielder,1998-02-16,right,174.0,72.0,3354
+487020,N. Zaniolo,Nicolò,Zaniolo,Midfielder,1999-07-02,left,190.0,79.0,3158
+492463,A. Tessiore,Andrea,Tessiore,Midfielder,1999-10-01,right,177.0,63.0,3231
+523089,A. Danzi,Andrea,Danzi,Midfielder,1999-02-25,right,175.0,68.0,3194
+527518,P. Giannotti,Pasquale,Giannotti,Midfielder,1999-06-05,right,171.0,64.0,26410
+529551,A. Riccardi,Alessio,Riccardi,Midfielder,2001-04-03,right,,,31889
+535716,S. Esposito,Salvatore,Esposito,Midfielder,2000-10-07,right,,,26442
+535738,P. Russo,Pio Francesco,Russo,Midfielder,1999-03-01,right,,,3275
+546357,R. Ladinetti,Riccardo,Ladinetti,Midfielder,2000-12-20,right,,,3700
+29640,M. Lemina,Mario,Lemina,Midfielder,1993-09-01,right,184.0,76.0,1619
+20620,Pedro Obiang,Pedro ,Mba Obiang Avomo,Midfielder,1992-03-27,right,185.0,75.0,1633
+515791,K. Taylor,Kyle,Taylor,Midfielder,1999-08-28,,,,1659
+8284,A. Lennon,Aaron ,Lennon,Midfielder,1987-04-16,right,165.0,63.0,1646
+3350,Fàbregas,Francesc,Fàbregas i Soler,Midfielder,1987-05-04,right,175.0,74.0,1610
+7961,C. Adam,Charlie,Adam,Midfielder,1985-12-10,left,185.0,82.0,1639
+7988,Y. Cabaye,Yohan,Cabaye,Midfielder,1986-01-14,right,174.0,71.0,16928
+3343,I. Afellay,Ibrahim,Afellay,Midfielder,1986-04-02,right,180.0,76.0,1639
+8314,G. Barry,Gareth,Barry,Midfielder,1981-02-23,left,185.0,79.0,1627
+8374,J. Morrison,James ,Morrison,Midfielder,1986-05-25,right,180.0,75.0,1627
+8017,S. Ireland,Stephen ,Ireland,Midfielder,1986-08-22,right,173.0,66.0,1615
+8319,J. Milner,James,Milner,Midfielder,1986-01-04,right,176.0,70.0,1612
+7932,D. Fletcher,Darren ,Fletcher,Midfielder,1984-02-01,right,184.0,74.0,1639
+77557,W. Routledge,Wayne,Routledge,Midfielder,1985-01-07,right,170.0,77.0,10531
+8324,Y. Touré,Gnégnéri Yaya,Touré,Midfielder,1983-05-13,right,189.0,90.0,null
+8561,M. Noble,Mark,Noble,Midfielder,1987-05-08,right,180.0,70.0,1633
+116,G. Wijnaldum,Georginio,Wijnaldum,Midfielder,1990-11-11,right,175.0,74.0,1612
+62091,J. Murphy,Jamie,Murphy,Midfielder,1989-08-28,right,175.0,64.0,8509
+70092,S. Defour,Steven,Defour,Midfielder,1988-04-15,right,175.0,72.0,1646
+25804,M. Sissoko,Moussa,Sissoko,Midfielder,1989-08-16,right,187.0,91.0,1624
+86308,C. Yacob,Claudio Ariel,Yacob,Midfielder,1987-07-18,right,181.0,73.0,1642
+8351,A. Surman,Andrew,Surman,Midfielder,1986-08-20,left,178.0,73.0,1659
+77552,N. Dyer,Nathan,Dyer,Midfielder,1987-11-29,right,167.0,62.0,10531
+8140,A. Lallana,Adam,Lallana,Midfielder,1988-05-10,right,172.0,73.0,1612
+7989,D. Gosling,Dan,Gosling,Midfielder,1990-02-02,right,183.0,79.0,1659
+8947,D. Marney,Dean,Marney,Midfielder,1984-01-31,right,183.0,72.0,1882
+8627,B. Watson,Ben,Watson,Midfielder,1985-07-09,right,178.0,69.0,1642
+7906,Juan Mata,Juan Manuel,Mata García,Midfielder,1988-04-28,left,170.0,63.0,1611
+11294,S. Arfield,Scott,Arfield,Midfielder,1988-11-01,right,178.0,70.0,8509
+8125,J. Cork,Jack,Cork,Midfielder,1989-06-25,right,185.0,69.0,1646
+3928,Vicente Iborra,Vicente,Iborra De La Fuente,Midfielder,1988-01-16,right,190.0,91.0,1631
+8111,J. Mutch,Jordon,Mutch,Midfielder,1991-12-02,right,188.0,81.0,15015
+262,L. Fer,Leroy,Fer,Midfielder,1990-01-05,right,188.0,79.0,10531
+8049,Lee Chung-Yong,Chung-Yong,Lee,Midfielder,1988-07-02,right,180.0,69.0,2448
+8143,M. Schneiderlin,Morgan,Schneiderlin,Midfielder,1989-11-08,right,185.0,75.0,1623
+25865,B. Sako,Bakary,Sako,Midfielder,1988-04-26,left,184.0,90.0,1627
+25798,E. Capoue,Etienne,Capoue,Midfielder,1988-07-11,right,190.0,87.0,1644
+173,R. van La Parra,Rajiv,van La Parra,Midfielder,1991-06-04,right,181.0,72.0,1673
+105338,H. Mkhitaryan,Henrikh,Mkhitaryan,Midfielder,1989-01-21,right,177.0,75.0,1609
+8142,J. Puncheon,Jason,Puncheon,Midfielder,1986-06-26,left,173.0,71.0,1628
+8623,J. McArthur,James,McArthur,Midfielder,1987-10-07,right,178.0,64.0,1628
+8624,J. McCarthy,James,McCarthy,Midfielder,1990-11-12,right,180.0,72.0,1623
+9293,M. Pugh,Marc,Pugh,Midfielder,1987-04-02,right,180.0,72.0,1659
+9414,M. Phillips,Matt,Phillips,Midfielder,1991-03-13,right,185.0,75.0,1627
+8285,J. Livermore,Jake,Livermore,Midfielder,1989-11-14,right,181.0,76.0,1627
+8086,D. Stephens,Dale,Stephens,Midfielder,1989-12-12,right,185.0,71.0,1651
+7967,J. Shelvey,Jonjo,Shelvey,Midfielder,1992-02-27,right,184.0,83.0,1613
+61967,V. Wanyama,Victor,Wanyama,Midfielder,1991-06-25,right,184.0,87.0,1624
+192748,M. James,Matty,James,Midfielder,1991-07-22,right,181.0,86.0,1631
+15823,D. Williams,Daniel,Williams,Midfielder,1989-03-08,right,182.0,76.0,1673
+8620,M. Diamé,Mohamed,Diamé,Midfielder,1987-06-14,right,185.0,80.0,1613
+61961,B. Kayal,Beram,Kayal,Midfielder,1988-05-02,right,178.0,74.0,1651
+7873,J. Wilshere,Jack,Wilshere,Midfielder,1992-01-01,left,172.0,68.0,1633
+9227,M. Ritchie,Matt,Ritchie,Midfielder,1989-09-10,left,173.0,71.0,1613
+179,L. Narsingh,Luciano,Narsingh,Midfielder,1990-09-13,right,175.0,75.0,10531
+8925,A. Westwood,Ashley,Westwood,Midfielder,1990-04-01,right,170.0,67.0,1646
+8959,J. Stanislas,Junior,Stanislas,Midfielder,1989-11-26,right,183.0,76.0,1659
+7929,T. Cleverley,Tom,Cleverley,Midfielder,1989-08-12,right,175.0,67.0,1644
+9194,Y. Bolasie,Yannick,Bolasie Yala,Midfielder,1989-05-24,right,185.0,84.0,1614
+3413,Ander Herrera,Ander,Herrera Agüera,Midfielder,1989-08-14,right,182.0,73.0,1611
+8013,M. Albrighton,Marc,Albrighton,Midfielder,1989-11-18,right,175.0,74.0,1631
+8471,A. Townsend,Andros,Townsend,Midfielder,1991-07-16,left,181.0,77.0,1628
+15526,P. Groß,Pascal,Groß,Midfielder,1991-06-15,right,181.0,78.0,1651
+20441,E. Lamela,Erik,Lamela,Midfielder,1992-03-04,left,181.0,80.0,1624
+466,D. Pröpper,Davy,Pröpper,Midfielder,1991-09-02,right,185.0,72.0,1651
+8897,J. Hogg,Jonathan,Hogg,Midfielder,1988-12-06,right,177.0,73.0,1673
+8495,D. Drinkwater,Danny,Drinkwater,Midfielder,1990-03-05,right,177.0,70.0,1610
+10252,S. Clucas,Sam,Clucas,Midfielder,1990-09-25,left,178.0,75.0,1639
+25537,G. Krychowiak,Grzegorz,Krychowiak,Midfielder,1990-01-29,right,187.0,84.0,13887
+7899,Oriol Romeu,Oriol,Romeu Vidal,Midfielder,1991-09-24,right,183.0,83.0,1619
+7868,A. Oxlade-Chamberlain,Alex,Oxlade-Chamberlain,Midfielder,1993-08-15,right,175.0,70.0,1612
+8422,W. Zaha,Wilfried,Zaha,Midfielder,1992-11-10,right,180.0,66.0,1628
+104745,J. Skalák,Jiří,Skalák,Midfielder,1992-03-12,right,177.0,76.0,1638
+54762,F. Ulvestad,Fredrik,Ulvestad,Midfielder,1992-05-19,right,183.0,83.0,6713
+9623,R. Brady,Robbie,Brady,Midfielder,1992-01-14,left,175.0,71.0,1646
+9419,T. Ince,Tom,Ince,Midfielder,1992-01-30,left,178.0,66.0,1639
+25950,A. Knockaert,Anthony,Knockaert,Midfielder,1991-11-20,left,172.0,69.0,1651
+41174,M. Lanzini,Manuel,Lanzini,Midfielder,1993-02-15,right,167.0,59.0,1633
+14886,M. Bešić,Muhamed,Bešić,Midfielder,1992-09-10,right,177.0,78.0,1620
+8116,N. Redmond,Nathan,Redmond,Midfielder,1994-03-06,right,173.0,75.0,1619
+26150,R. Mahrez,Riyad,Mahrez,Midfielder,1991-02-21,left,179.0,62.0,1625
+56,D. Klaassen,Davy,Klaassen,Midfielder,1993-02-21,right,179.0,70.0,2443
+62224,R. Fraser,Ryan,Fraser,Midfielder,1994-02-24,right,163.0,62.0,1659
+28292,A. Doucouré,Abdoulaye,Doucouré,Midfielder,1993-01-01,right,183.0,75.0,1644
+8976,T. Carroll,Tom,Carroll,Midfielder,1992-05-28,left,178.0,66.0,10531
+28291,T. Bakayoko,Tiemoué,Bakayoko,Midfielder,1994-08-17,right,184.0,72.0,3157
+62344,J. Fulton,Jay,Fulton,Midfielder,1994-04-04,right,178.0,68.0,10531
+70215,C. Atsu,Christian ,Atsu Twasam,Midfielder,1992-01-10,left,172.0,68.0,1613
+212651,C. Musonda,Charly Junior,Musonda,Midfielder,1996-10-15,right,173.0,66.0,24
+9739,J. Ibe,Jordon ,Ibe,Midfielder,1995-12-08,right,176.0,81.0,1659
+8144,J. Ward-Prowse,James ,Ward-Prowse,Midfielder,1994-11-01,right,173.0,66.0,1619
+8290,A. Pritchard,Alex ,Pritchard,Midfielder,1993-05-03,right,171.0,62.0,1673
+134294,I. Hayden,Isaac,Hayden,Midfielder,1995-03-22,right,187.0,79.0,1613
+8981,W. Hughes,Will,Hughes,Midfielder,1995-04-17,left,185.0,74.0,1644
+215983,S. Boufal,Sofiane,Boufal,Midfielder,1993-09-17,right,170.0,60.0,692
+217078,D. Amartey,Daniel,Amartey,Midfielder,1994-12-21,right,186.0,79.0,1631
+247248,S. March,Solly,March,Midfielder,1994-07-20,left,180.0,72.0,1651
+254898,Kenedy,Robert Kenedy,Nunes do Nascimento,Midfielder,1996-02-08,left,182.0,77.0,1613
+259531,E. Hyndman,Emerson,Hyndman,Midfielder,1996-04-09,right,170.0,61.0,8514
+258141,E. Rakip,Erdal,Rakip,Midfielder,1996-02-13,right,179.0,73.0,9707
+274488,J. Lolley,Joe,Lolley,Midfielder,1992-08-25,left,178.0,72.0,1642
+276059,C. Mahoney,Connor,Mahoney,Midfielder,1997-02-12,left,175.0,67.0,1618
+279709,K. Palmer,Kasey,Palmer,Midfielder,1996-11-09,right,175.0,68.0,1621
+279717,A. Maitland-Niles,Ainsley,Maitland-Niles,Midfielder,1997-08-29,right,177.0,71.0,1609
+283142,D. Gray,Demarai,Gray,Midfielder,1996-06-28,right,180.0,74.0,1631
+284476,N. Vlašić,Nikola,Vlašić,Midfielder,1997-10-04,right,178.0,80.0,13886
+291594,K. Scott,Kyle,Scott,Midfielder,1997-12-22,right,172.0,68.0,37
+291528,D. Lukebakio,Dodi,Lukebakio,Midfielder,1997-09-24,left,187.0,77.0,2502
+293686,J. Murphy,Jacob,Murphy,Midfielder,1995-02-24,right,173.0,67.0,1613
+297258,S. Kaikai,Sullay,Kaikai,Midfielder,1995-08-26,right,178.0,70.0,1628
+297733,S. McQueen,Sam,McQueen,Midfielder,1995-02-06,left,181.0,70.0,1620
+302518,L. Cook,Lewis,Cook,Midfielder,1997-02-03,right,175.0,71.0,1659
+302520,J. Sims,Joshua,Sims,Midfielder,1997-03-28,left,168.0,67.0,1637
+303357,P. Billing,Philip,Billing,Midfielder,1996-06-11,left,197.0,83.0,1673
+339789,Mikel Merino,Mikel,Merino Zazón,Midfielder,1996-06-22,left,187.0,79.0,687
+346071,O. Burke,Oliver,Burke,Midfielder,1997-04-07,right,188.0,74.0,1627
+346159,J. Willock,Joe,Willock,Midfielder,1999-08-20,right,179.0,,39822
+353236,T. Davies,Tom,Davies,Midfielder,1998-06-30,right,180.0,78.0,1623
+361843,S. Hakšabanović,Sead,Hakšabanović,Midfielder,1999-05-04,right,174.0,69.0,683
+365718,M. Butcher,Matt,Butcher,Midfielder,1997-05-14,left,188.0,83.0,26679
+365707,J. Cullen,Josh,Cullen,Midfielder,1996-04-07,right,175.0,70.0,1617
+379203,M. Browne,Marcus,Browne,Midfielder,1997-12-18,right,179.0,74.0,1683
+379205,G. Diangana,Grady,Diangana,Midfielder,1998-04-19,left,181.0,73.0,1633
+379207,M. Makasi,Moses,Makasi,Midfielder,1995-09-22,,,,39812
+393955,S. Hughes,Sam,Hughes,Midfielder,1997-04-15,,,,39801
+397174,S. McTominay,Scott,McTominay,Midfielder,1996-12-08,right,193.0,88.0,1611
+397098,R. Nelson,Reiss,Nelson,Midfielder,1999-12-10,right,176.0,71.0,2482
+399653,Domingos Quina,Domingos,Quina,Midfielder,1999-11-18,right,173.0,65.0,1644
+399564,L. Sørensen,Lasse,Sørensen,Midfielder,1999-10-21,right,185.0,75.0,1639
+399579,J. Molumby,Jayson,Molumby,Midfielder,1999-08-06,right,177.0,64.0,39806
+404397,Brahim Diaz,Brahim,Abdelkader Diaz,Midfielder,1999-08-03,right,170.0,68.0,1625
+419784,H. Choudhury,Hamza,Choudhury,Midfielder,1997-10-01,right,178.0,64.0,39801
+434159,S. Field,Sam,Field,Midfielder,1998-05-08,left,185.0,73.0,1627
+442211,A. Sabiri,Abdelhamid,Sabiri,Midfielder,1996-11-28,right,183.0,80.0,1673
+447043,A. O'Neill,Aiden,O'Neill,Midfielder,1998-07-04,right,178.0,70.0,8310
+447205,P. Foden,Phil,Foden,Midfielder,2000-05-28,left,175.0,68.0,1625
+447254,R. Harper,Rekeem,Harper,Midfielder,2000-03-08,right,188.0,64.0,1627
+447379,B. Baningime,Beni,Baningime,Midfielder,1998-09-09,right,178.0,70.0,1623
+447965,T. Oakley-Boothe,Tashan,Oakley-Boothe,Midfielder,2000-02-14,right,182.0,76.0,39825
+448708,H. Barnes,Harvey,Barnes,Midfielder,1997-12-09,right,174.0,66.0,1627
+450826,C. Hudson-Odoi,Callum,Hudson-Odoi,Midfielder,2000-11-07,right,182.0,79.0,39798
+487048,C. Stewart,Carl,Stewart,Midfielder,1997-05-02,,174.0,68.0,39926
+497988,N. Kirby,Nya,Kirby,Midfielder,2000-01-31,right,173.0,66.0,39916
+532949,D. McNeil,Dwight,McNeil,Midfielder,1999-11-22,,,,40023
+14728,B. Schweinsteiger,Bastian,Schweinsteiger,Midfielder,1984-08-01,right,183.0,79.0,7848
+61963,J. Ledley,Joe,Ledley,Midfielder,1987-01-23,left,183.0,73.0,1647
+8421,J. Williams,Jonathan,Williams,Midfielder,1993-10-09,right,168.0,60.0,1628
+3599,J. Montero,Jefferson Antonio,Montero Vite,Midfielder,1989-09-01,right,169.0,64.0,10531
+343729,R. Kent,Ryan,Kent,Midfielder,1996-11-11,right,172.0,65.0,8509
+8658,S. Quinn,Stephen,Quinn,Midfielder,1986-04-01,left,168.0,60.0,1710
+559187,William,William,De Camargo,Midfielder,1999-02-27,,,,14517
+86623,A. Fernández,Augusto Matías,Fernández,Midfielder,1986-04-10,right,177.0,73.0,9171
+3394,Bruno Gama,Bruno Alexandre,Vilela Gama,Midfielder,1987-11-15,right,175.0,72.0,12520
+70121,N. Gaitán,Osvaldo Nicolás Fabián,Gaitán,Midfielder,1988-02-23,left,174.0,68.0,9192
+4243,Verza,José Antonio,García Rabasco,Midfielder,1986-09-29,right,177.0,69.0,751
+127719,A. Katai,Aleksandar,Katai,Midfielder,1991-02-06,right,179.0,70.0,7848
+32601,Bebé,Tiago Manuel,Dias Correia,Midfielder,1990-07-12,right,190.0,83.0,713
+4379,Jonathan Viera,Jonathan,Viera Ramos,Midfielder,1989-09-21,right,171.0,67.0,9130
+6684,Jony,Jonathan,Rodríguez Menéndez,Midfielder,1991-07-09,left,179.0,76.0,696
+4366,Hernán,Hernán Daniel,Santana Trujillo,Midfielder,1990-08-26,right,181.0,71.0,697
+114055,Óscar Romero,Óscar David,Romero Villamayor,Midfielder,1992-07-04,left,176.0,71.0,9134
+91122,J. Narváez,Juan José,Narváez Solarte,Midfielder,1995-02-12,right,181.0,79.0,708
+4880,Robert Ibañez,Robert,Ibáñez Castro,Midfielder,1993-03-22,right,175.0,67.0,698
+135113,A. Hjulsager,Andrew,Hjulsager,Midfielder,1995-01-15,right,175.0,72.0,692
+167117,Ager Aketxe,Ager,Aketxe Barrutia,Midfielder,1993-12-30,left,175.0,69.0,700
+240681,Roberto Olabe,Roberto,Olabe del Arco,Midfielder,1996-05-05,left,175.0,70.0,792
+254188,Matías Nahuel,Matías Nahuel,Leiva Esquivel,Midfielder,1996-11-22,right,172.0,70.0,12509
+253551,W. Montoya,Walter Iván,Montoya,Midfielder,1993-06-21,right,172.0,72.0,15408
+256854,L. Suárez,Leonardo Gabriel,Suárez,Midfielder,1996-03-03,left,167.0,60.0,690
+263092,Borja Lasso,Francisco Borja,Lasso de la Vega Gayán,Midfielder,1994-01-01,right,178.0,72.0,680
+266312,E. Cecchini,Emanuel,Cecchini,Midfielder,1996-12-24,right,180.0,77.0,12056
+279570,Imanol Sarriegi,Imanol,Sarriegi Isasa,Midfielder,1995-04-27,right,182.0,70.0,16722
+279556,A. Sané,Arona,Sané,Midfielder,1995-06-21,right,173.0,61.0,9492
+282442,Carles Aleñà,Carles,Aleñà Castillo,Midfielder,1998-01-05,left,180.0,73.0,676
+286030,K. Bare,Keidi,Bare,Midfielder,1997-08-28,right,174.0,66.0,710
+293856,Dani Molina,Daniel,Molina Orta,Midfielder,1996-03-14,left,183.0,72.0,718
+344046,Oriol Busquets,Oriol,Busquets Mas,Midfielder,1999-01-20,right,185.0,77.0,759
+352789,Óscar Rodríguez,Óscar,Rodríguez Arnaiz,Midfielder,1998-06-28,right,174.0,67.0,712
+352788,Manu Morlanes,Manuel,Morlanes Ariño,Midfielder,1999-01-12,right,178.0,75.0,682
+357981,Gonzalo Villar,Gonzalo,Villar del Fraile,Midfielder,1998-03-23,right,180.0,73.0,702
+359844,Pastrana,Victor,Pastrana Carrasco,Midfielder,1996-09-27,left,179.0,65.0,718
+367391,Toni Moya,Antonio,Moya Vega,Midfielder,1998-03-20,right,,,734
+373713,Christian Rivera,Christian,Rivera Hernández,Midfielder,1997-07-09,right,191.0,88.0,802
+405974,Juan Agüero,Juan Cruz,Agüero Núñez,Midfielder,1999-05-27,left,,,969
+408293,Javi Ontiveros,Javier,Ontiveros Parra,Midfielder,1997-09-09,right,170.0,72.0,683
+450650,Imanol García,Imanol,García Lugea,Midfielder,1995-12-26,right,178.0,73.0,754
+461173,F. Feuillassier,Francisco,Feuillassier Ábalo,Midfielder,1998-05-12,right,172.0,69.0,736
+472489,Lara,José,Alonso Lara,Midfielder,2000-03-07,right,167.0,60.0,771
+476095,Jose Carlos,Jose Carlos,Sanchez Gonzalez,Midfielder,1998-08-24,right,177.0,68.0,710
+477352,Ander Guevara,Ander,Guevara Lajo,Midfielder,1997-07-07,right,180.0,73.0,723
+485383,Álex Mula,Alejandro Miguel,Mula Sanchez,Midfielder,1996-07-23,right,178.0,68.0,683
+499843,Edu Expósito,Eduardo,Expósito Jaén,Midfielder,1996-08-01,right,178.0,68.0,677
+517435,San Bartolomé,Víctor,San Bartolomé Prieto,Midfielder,1999-10-26,right,,,729
+519496,Fabio González,Fabio,González Estupiñan,Midfielder,1997-02-12,right,176.0,65.0,1074
+282994,D. Dražić,Dejan,Dražić,Midfielder,1995-09-26,right,178.0,66.0,14376
+396513,Alex Pozo,Alejandro,Pozo Pozo,Midfielder,1999-02-22,right,173.0,62.0,846
+49992,I. Hajrović,Izet,Hajrović,Midfielder,1991-08-04,left,177.0,72.0,9417
+20531,W. Sneijder,Wesley,Sneijder,Midfielder,1984-06-09,right,171.0,67.0,16444
+29590,E. Bourgaud,Emmanuel,Bourgaud,Midfielder,1987-10-25,right,179.0,77.0,3829
+38236,J. Delaplace,Jonathan,Delaplace,Midfielder,1986-03-20,right,167.0,68.0,3788
+29137,J. Grimm,Jérémy,Grimm,Midfielder,1987-03-27,right,181.0,69.0,3779
+138577,C. Philipps,Chris,Philipps,Midfielder,1994-03-08,right,182.0,80.0,13505
+27646,P. Capelle,Pierrick,Capelle,Midfielder,1987-04-15,left,181.0,73.0,3799
+28117,R. Ghezzal,Rachid,Ghezzal,Midfielder,1992-05-09,left,182.0,70.0,1631
+28990,D. Liénard,Dimitri,Liénard,Midfielder,1988-02-13,left,184.0,77.0,3779
+28230,A. Tameze,Adrien ,Tameze,Midfielder,1994-11-04,right,180.0,78.0,3775
+28866,K. Azamoum,Karim,Azamoum,Midfielder,1990-01-17,right,178.0,74.0,700
+29641,B. Pelé,Bryan,Pelé,Midfielder,1992-03-25,left,169.0,65.0,3795
+30437,F. Mollet,Florent,Mollet,Midfielder,1991-11-19,right,170.0,67.0,3787
+30427,J. Marié,Jordan,Marié,Midfielder,1991-09-29,right,177.0,73.0,3804
+28232,I. Amadou,Ibrahim,Amadou,Midfielder,1993-04-06,right,184.0,81.0,680
+28948,G. Fofana,Guessouma,Fofana,Midfielder,1992-12-17,right,184.0,78.0,3785
+28115,N. Fekir,Nabil,Fekir,Midfielder,1993-07-18,left,173.0,72.0,3766
+135937,Cafú,Carlos Miguel,Ribeiro Dias,Midfielder,1993-02-26,right,183.0,84.0,13505
+216614,C. Martins Pereira,Christopher,Martins Pereira,Midfielder,1997-02-19,right,188.0,72.0,3795
+229198,H. Manzala,Harisson,Manzala,Midfielder,1994-03-06,right,177.0,71.0,3799
+228981,B. Bourigeaud,Benjamin,Bourigeaud,Midfielder,1994-01-14,right,178.0,68.0,3774
+228983,W. Cyprien,Wylan,Cyprien,Midfielder,1995-01-28,right,180.0,75.0,3775
+229140,Y. Bodiger,Yann,Bodiger,Midfielder,1995-02-09,left,188.0,80.0,3780
+229119,N. Gandi,Najib,Gandi,Midfielder,1994-06-23,,,,3924
+229124,A. Hunou,Adrien,Hunou,Midfielder,1994-01-19,right,176.0,66.0,3774
+240225,J. Benet,Jessy,Benet,Midfielder,1995-06-24,left,186.0,75.0,3798
+257750,Thiago Maia,Thiago,Maia Alencar,Midfielder,1997-03-23,left,179.0,76.0,3776
+260002,V. Rongier,Valentin,Rongier,Midfielder,1994-12-07,right,172.0,70.0,3770
+331918,D. Bahamboula,Dylan,Bahamboula,Midfielder,1995-05-22,right,185.0,68.0,11630
+302908,A. Ribelin,Anthony,Ribelin,Midfielder,1996-04-08,right,180.0,78.0,3899
+325781,J. Lea Siliki,James Edward,Lea Siliki,Midfielder,1996-06-12,left,183.0,70.0,3774
+330395,G. Hein,Gauthier,Hein,Midfielder,1996-08-07,left,170.0,65.0,3777
+347198,L. Callegari,Lorenzo,Callegari,Midfielder,1998-02-27,right,174.0,71.0,3182
+370093,E. Owusu,Elisha,Owusu,Midfielder,1997-11-07,right,182.0,72.0,3768
+394009,Y. Maziz,Youssef,Maziz,Midfielder,1998-06-24,right,175.0,68.0,3854
+394577,C. Faussot,Corentin,Faussot,Midfielder,1998-01-04,,,,4062
+421809,V. Marcel,Vincent,Marcel,Midfielder,1997-04-09,left,180.0,65.0,3795
+426704,L. Fournier,Lilian,Fournier,Midfielder,1998-05-18,right,166.0,58.0,3919
+426712,M. Camara,Mahdi,Camara,Midfielder,1998-06-30,right,178.0,66.0,3930
+426771,M. Sivis,Maxime,Sivis,Midfielder,1998-04-01,,,,4038
+453631,K. Rocha Santos,Kenny,Rocha Santos,Midfielder,2000-01-03,right,174.0,67.0,3930
+472194,Y. Adli,Yacine,Adli,Midfielder,2000-07-29,right,183.0,72.0,3928
+480145,A. Tchouaméni,Aurélien,Tchouaméni,Midfielder,2000-01-27,right,185.0,76.0,3772
+489202,Y. Sari,Yusuf,Sari,Midfielder,1998-11-20,left,165.0,55.0,3797
+525231,B. Hadraoui,Bilal,Hadraoui,Midfielder,1999-05-28,,,,3919
+14932,S. Medojević,Slobodan,Medojević,Midfielder,1990-11-20,right,183.0,78.0,2520
+19118,P. Klement,Phillipp,Klement,Midfielder,1992-09-09,left,174.0,71.0,2491
+145014,O. Bulut,Onur,Bulut,Midfielder,1994-04-16,right,179.0,69.0,2493
+224877,M. Bähre,Mike-Steven,Bähre,Midfielder,1995-08-10,right,179.0,70.0,1663
+263615,N. Sessa,Nicolás,Sessa,Midfielder,1996-03-23,left,171.0,68.0,2483
+266532,E. Ofori,Ebenezer,Ofori,Midfielder,1995-07-01,left,172.0,70.0,32556
+302608,M. Besuschkow,Max,Besuschkow,Midfielder,1997-05-31,right,187.0,78.0,5120
+337799,A. Ouahim,Anas,Ouahim,Midfielder,1997-09-23,right,175.0,68.0,2501
+367620,N. Dorsch,Niklas,Dorsch,Midfielder,1998-01-15,right,178.0,76.0,2658
+383237,M. Čović,Maurice,Čović,Midfielder,1998-04-17,right,175.0,62.0,2457
+391515,A. Herzog,Aaron,Herzog,Midfielder,1998-01-30,right,178.0,,2619
+391425,R. Baku,Ridle Bote,Nzuzi Baku,Midfielder,1998-04-08,right,176.0,73.0,2460
+391439,M. Shabani,Meritan,Shabani,Midfielder,1999-03-15,right,,,2594
+448127,C. Führich,Chris,Führich,Midfielder,1998-01-09,right,178.0,69.0,2463
+448215,L. Maina,Linton,Maina,Midfielder,1999-06-23,right,173.0,65.0,2455
+472696,Sergio Gómez,Sergio,Gómez Martín,Midfielder,2000-09-04,left,171.0,68.0,2447
+495709,N. Stierlin,Niclas,Stierlin,Midfielder,2000-01-22,right,182.0,,23886
+74943,L. Kleinheisler,László,Kleinheisler,Midfielder,1994-04-08,right,173.0,70.0,11042
+221443,M. Gouaida,Mohamed,Gouaida,Midfielder,1993-05-15,left,178.0,72.0,2694
+33091,E. Zengin,Erkan,Zengin,Midfielder,1985-08-05,right,180.0,72.0,4539
+82520,D. Kolář,Daniel,Kolář,Midfielder,1985-10-27,right,181.0,77.0,11255
+101690,B. Dzsudzsák,Balázs,Dzsudzsák,Midfielder,1986-12-23,left,179.0,76.0,16941
+32539,M. Stoch,Miroslav,Stoch,Midfielder,1989-10-19,right,167.0,66.0,11242
+3725,Á. Pintér,Ádám,Pintér,Midfielder,1988-06-12,right,190.0,76.0,10186
+50072,S. Gashi,Shkëlzen Taib,Gashi,Midfielder,1988-07-15,left,182.0,75.0,7853
+83591,A. Prepeliță,Andrei,Prepeliță,Midfielder,1985-12-08,right,179.0,74.0,11666
+101633,D. Torbinski,Dmitri,Torbinski,Midfielder,1984-04-28,left,175.0,64.0,13998
+14744,W. Kvist,William Vitved,Kvist Jørgensen,Midfielder,1985-02-24,right,184.0,80.0,7452
+99462,T. Jodłowiec,Tomasz,Jodłowiec,Midfielder,1985-09-08,right,190.0,86.0,13530
+104867,V. Pečovský,Viktor,Pečovský,Midfielder,1983-05-24,right,171.0,72.0,14368
+105802,Taison,Taison,Barcellos Freda,Midfielder,1988-01-13,right,172.0,64.0,14504
+83590,A. Chipciu,Alexandru Mihăiță,Chipciu,Midfielder,1989-05-18,right,177.0,71.0,11241
+83824,M. Pintilii,Mihai Doru,Pintilii,Midfielder,1984-11-09,right,180.0,78.0,11565
+99446,K. Mączyński,Krzysztof,Mączyński,Midfielder,1987-05-23,right,175.0,66.0,13656
+105606,D. Garmash,Denys,Garmash,Midfielder,1990-04-19,right,186.0,72.0,14503
+51398,O. Lewicki,Oscar,Lewicki,Midfielder,1992-07-14,right,171.0,68.0,6709
+134702,L. Dendoncker,Leander,Dendoncker,Midfielder,1995-04-15,right,188.0,76.0,1629
+241566,V. Kovalenko,Viktor,Kovalenko,Midfielder,1996-02-14,right,182.0,75.0,14504
+54375,B. Dočkal,Bořek,Dočkal,Midfielder,1988-09-30,right,182.0,72.0,8061
+84017,A. Popa,Adrian,Popa,Midfielder,1988-08-16,right,169.0,71.0,1637
+284470,A. Ćorić,Ante,Ćorić,Midfielder,1997-04-14,right,176.0,59.0,3158
+99634,F. Starzyński,Filip,Starzyński,Midfielder,1991-05-27,right,184.0,70.0,13520
+56183,E. Bjarnason,Theódór Elmar,Bjarnason,Midfielder,1987-03-04,both,183.0,78.0,null
+8989,J. Ward,Jamie,Ward,Midfielder,1986-05-12,right,165.0,59.0,1617
+8534,D. Vaughan,David,Vaughan,Midfielder,1983-02-18,left,168.0,70.0,1677
+13492,G. Williams,George Christopher,Williams,Midfielder,1995-09-07,right,173.0,74.0,1713
+361536,R. Avila,Ricardo,Guardia Avila,Midfielder,1997-02-04,left,,,62943

@@ -1,12 +1,15 @@
-# Loads every precomputed result from src/ once at startup and keeps it in
-# memory, so the API endpoints in main.py are just quick lookups -- nothing
-# here re-reads the raw JSON or re-runs the hour-scale pipeline.
+# Loads every precomputed result once at startup and keeps it in memory, so
+# the API endpoints in main.py are just quick lookups -- nothing here
+# re-reads the raw JSON or re-runs the hour-scale analysis pipeline.
 #
-# Reuses the actual Steps 3-6 code in src/ (rather than reimplementing any
-# of it) so the app can never drift from what the paper reports.
+# Reads only the small CSVs in app/backend/data_files/ (a few MB total),
+# never the ~900MB raw dataset or the large intermediate caches that the
+# full src/ pipeline uses locally. This keeps the deployed backend fully
+# self-contained within app/backend/, with no dependency on files elsewhere
+# in the repo. data_files/ is a snapshot of data/processed/ -- re-copy it
+# (see the project README for the exact files) whenever the upstream
+# analysis in src/ is re-run with different results.
 
-import json
-import sys
 from pathlib import Path
 
 import numpy as np
@@ -15,14 +18,9 @@ from sklearn.decomposition import PCA
 from sklearn.preprocessing import StandardScaler
 from sklearn.metrics.pairwise import cosine_similarity
 
-PROJECT_ROOT = Path(__file__).resolve().parent.parent.parent
-sys.path.insert(0, str(PROJECT_ROOT / "src"))
+from logic import FEATURE_COLUMNS
 
-from similarity_baseline import FEATURE_COLUMNS  # noqa: E402
-from stability import build_profiles_for_players  # noqa: E402
-
-PROCESSED_DIR = PROJECT_ROOT / "data" / "processed"
-RAW_DIR = PROJECT_ROOT / "data" / "raw"
+DATA_DIR = Path(__file__).resolve().parent / "data_files"
 
 BASELINE_MIN_MINUTES = 900
 
@@ -52,16 +50,15 @@ def player_label(row) -> str:
 
 
 def load():
-    store.profiles = pd.read_csv(PROCESSED_DIR / "player_profiles_midfielders.csv")
-    store.players = pd.read_csv(PROCESSED_DIR / "players_midfielders.csv").set_index("wyId")
+    store.profiles = pd.read_csv(DATA_DIR / "player_profiles_midfielders.csv")
+    store.players = pd.read_csv(DATA_DIR / "players_midfielders.csv").set_index("wyId")
 
-    with open(RAW_DIR / "teams.json") as f:
-        teams = json.load(f)
-    store.teams = {t["wyId"]: t["name"] for t in teams}
+    teams_df = pd.read_csv(DATA_DIR / "teams.csv")
+    store.teams = dict(zip(teams_df["wyId"], teams_df["name"]))
 
-    store.baseline_top10 = pd.read_csv(PROCESSED_DIR / "similarity_baseline_top10.csv")
-    store.pca_top10 = pd.read_csv(PROCESSED_DIR / "similarity_pca_euclidean_top10.csv")
-    store.stability = pd.read_csv(PROCESSED_DIR / "stability_results.csv")
+    store.baseline_top10 = pd.read_csv(DATA_DIR / "similarity_baseline_top10.csv")
+    store.pca_top10 = pd.read_csv(DATA_DIR / "similarity_pca_euclidean_top10.csv")
+    store.stability = pd.read_csv(DATA_DIR / "stability_results.csv")
 
     # Same standardisation + similarity matrix as Step 4's baseline model.
     X = store.profiles[FEATURE_COLUMNS].values
@@ -76,8 +73,7 @@ def load():
     store.pca_2d = PCA(n_components=2, svd_solver="full").fit_transform(store.X_scaled)
 
     # Pre-cutoff profiles for every midfielder, for the live threshold slider.
-    all_midfielders = pd.read_csv(PROCESSED_DIR / "players_midfielders.csv")
-    store.all_profiles = build_profiles_for_players(set(all_midfielders["wyId"]))
+    store.all_profiles = pd.read_csv(DATA_DIR / "player_profiles_all_midfielders.csv")
 
     print(f"Loaded {len(store.profiles)} qualifying player profiles "
           f"({len(store.all_profiles)} total midfielders).")

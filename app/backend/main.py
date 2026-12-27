@@ -7,19 +7,11 @@
 # demand (fast: standardising and comparing at most ~1,250 players by 16
 # features takes a fraction of a second).
 
-import sys
-from pathlib import Path
-
 from fastapi import FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
 
-PROJECT_ROOT = Path(__file__).resolve().parent.parent.parent
-sys.path.insert(0, str(PROJECT_ROOT / "src"))
-
-from similarity_baseline import FEATURE_COLUMNS, top_n_similar  # noqa: E402
-from stability import jaccard_overlap, similarity_from_features  # noqa: E402
-
-from data import BASELINE_MIN_MINUTES, player_label, store, load  # noqa: E402
+from logic import FEATURE_COLUMNS, top_n_similar, jaccard_overlap, similarity_from_features
+from data import BASELINE_MIN_MINUTES, player_label, store, load
 
 FEATURE_LABELS = {
     "passes_p90": "Passes /90",
@@ -42,9 +34,12 @@ FEATURE_LABELS = {
 
 app = FastAPI(title="Player Similarity API")
 
+# This API is public, read-only, and serves no cookies or auth -- a wildcard
+# origin is safe here and avoids having to hardcode the frontend's deployed
+# URL (which can change across preview deployments).
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["http://localhost:3000"],
+    allow_origins=["*"],
     allow_methods=["*"],
     allow_headers=["*"],
 )
