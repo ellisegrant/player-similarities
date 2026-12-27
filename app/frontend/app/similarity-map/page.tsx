@@ -12,13 +12,15 @@ import {
   YAxis,
 } from "recharts";
 import { api, type PcaPoint } from "@/lib/api";
+import ApiErrorBanner from "@/components/ApiErrorBanner";
 
 export default function SimilarityMapPage() {
   const [points, setPoints] = useState<PcaPoint[]>([]);
+  const [error, setError] = useState<string | null>(null);
   const router = useRouter();
 
   useEffect(() => {
-    api.pca().then(setPoints);
+    api.pca().then(setPoints).catch((err) => setError(String(err)));
   }, []);
 
   return (
@@ -33,7 +35,8 @@ export default function SimilarityMapPage() {
           the Explorer.
         </p>
       </div>
-      <div className="rounded-lg border border-slate-200 bg-white p-4 shadow-sm">
+      {error && <ApiErrorBanner error={error} />}
+      {!error && <div className="rounded-lg border border-slate-200 bg-white p-4 shadow-sm">
         <ResponsiveContainer width="100%" height={560}>
           <ScatterChart margin={{ top: 20, right: 20, bottom: 20, left: 20 }}>
             <CartesianGrid strokeDasharray="3 3" />
@@ -58,13 +61,13 @@ export default function SimilarityMapPage() {
               fillOpacity={0.6}
               onClick={(point) => {
                 const clicked = (point as { payload?: PcaPoint }).payload;
-                if (clicked) router.push(`/?player=${clicked.playerId}`);
+                if (clicked) router.push(`/explorer?player=${clicked.playerId}`);
               }}
               cursor="pointer"
             />
           </ScatterChart>
         </ResponsiveContainer>
-      </div>
+      </div>}
     </div>
   );
 }

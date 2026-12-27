@@ -4,7 +4,8 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 
 const LINKS = [
-  { href: "/", label: "Player Explorer" },
+  { href: "/", label: "Home" },
+  { href: "/explorer", label: "Player Explorer" },
   { href: "/similarity-map", label: "Similarity Map" },
   { href: "/stability", label: "Stability Lab" },
 ];
@@ -15,10 +16,10 @@ export default function NavBar() {
   return (
     <header className="border-b border-slate-200 bg-white">
       <div className="mx-auto flex max-w-6xl items-center justify-between px-6 py-4">
-        <div>
+        <Link href="/" className="block">
           <p className="text-sm font-medium text-emerald-700">Reliable Player Similarity</p>
           <h1 className="text-lg font-semibold text-slate-900">Midfielder Similarity Explorer</h1>
-        </div>
+        </Link>
         <nav className="flex gap-1">
           {LINKS.map((link) => {
             const active = pathname === link.href;

@@ -4,6 +4,7 @@ import { useEffect, useMemo, useState } from "react";
 import { api, type Player, type StabilityGroup, type ThresholdResponse } from "@/lib/api";
 import BoxPlot from "@/components/BoxPlot";
 import PlayerSearch from "@/components/PlayerSearch";
+import ApiErrorBanner from "@/components/ApiErrorBanner";
 
 const VARIANT_ORDER: { experiment: string; variant: string; label: string }[] = [
   { experiment: "6b_minutes_threshold", variant: "450min", label: "Threshold 450 min" },
@@ -23,10 +24,11 @@ export default function StabilityLabPage() {
   const [selected, setSelected] = useState<Player | null>(null);
   const [threshold, setThreshold] = useState(900);
   const [result, setResult] = useState<ThresholdResponse | null>(null);
+  const [error, setError] = useState<string | null>(null);
 
   useEffect(() => {
-    api.stabilitySummary().then(setSummary);
-    api.players().then(setPlayers);
+    api.stabilitySummary().then(setSummary).catch((err) => setError(String(err)));
+    api.players().then(setPlayers).catch((err) => setError(String(err)));
   }, []);
 
   // Pool the 20 match-resampling repeats into one combined box, same as fig8.
@@ -58,10 +60,19 @@ export default function StabilityLabPage() {
 
   useEffect(() => {
     const handle = setTimeout(() => {
-      api.stabilityThreshold(threshold, selected?.playerId).then(setResult);
+      api.stabilityThreshold(threshold, selected?.playerId).then(setResult).catch((err) => setError(String(err)));
     }, 150);
     return () => clearTimeout(handle);
   }, [threshold, selected]);
+
+  if (error) {
+    return (
+      <div className="space-y-4">
+        <h2 className="text-lg font-semibold">Stability Lab</h2>
+        <ApiErrorBanner error={error} />
+      </div>
+    );
+  }
 
   return (
     <div className="space-y-8">
